@@ -8,11 +8,11 @@ In our department examinations, quiz, assignment, and tools to help you measure 
 
 ***
 
-### Database
-  What is database? Database is basically an environment where data is stored on a local computer or server. Databases are designed to ensure that data is secure, organized and easily accessible. In this project, the system needs a database to securely store and protect the data entered in excel. We decided to use ……… It will be used to store the data entered as a database priority in the project. When requested, it will transmit the data in its storage to the program and the program will generate a report according to the given values. 
-
 ### Excel
   Microsoft Excel is a spreadsheet program available for both Windows and Mac OS X platforms, created by the Microsoft company for the purpose of creating spreadsheets. We chose excel to use in-app input output data. We planned to export the data to excel application for more convenient and legible listing. Student and course reports will be displayed with templates on excel.
+
+### Database
+  What is database? Database is basically an environment where data is stored on a local computer or server. Databases are designed to ensure that data is secure, organized and easily accessible. In this project, the system needs a database to securely store and protect the data entered in excel. We decided to use ……… It will be used to store the data entered as a database priority in the project. When requested, it will transmit the data in its storage to the program and the program will generate a report according to the given values. 
 
 ***
 
