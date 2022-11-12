@@ -10,10 +10,10 @@
 
 ***
 > ## Tools
-> 1. ``### Phyton
+> ### Phyton
 > Python is an object- acquainted, illuminative, unitary( modular) and interactive high- position programming language.Simple syntax grounded on indentations makes the language easier to learn and keep in mind. This gives it the point of being a language in which programming can be started without wasting time with the details of the syntax. One of the main reasons why we chose this programming language is its modular structure, it supports the class string( system) and all kinds of data field input. This is because it can work on nearly any platform.( Unix, Linux, Mac, Windows, Amiga, Symbian). The purpose of using this language in the design is to calculate the earnings and yields of the stored data. It's aimed to use the Qt library to produce a desktop operation. There are also other libraries and helpful tools available in the references section.
 
-> 2.### Excel
+> ### Excel
 >   Microsoft Excel is a spreadsheet program available for both Windows and Mac OS X platforms, created by the Microsoft company for the purpose of creating spreadsheets. We chose excel to use in-app input output data. We planned to export the data to excel application for more convenient and legible listing. Student and course reports will be displayed with templates on excel.
 
 > 3. ### Database
