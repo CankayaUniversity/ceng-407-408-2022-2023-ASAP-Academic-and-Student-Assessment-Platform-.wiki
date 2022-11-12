@@ -7,7 +7,7 @@ In our department examinations, quiz, assignment, and tools to help you measure 
   All work for which students are graded during the learning period must be preserved. For this, it will be safer and easier to back up school data with the transition to digital. The success rate of the course will be determined by displaying the correct - incorrect ratios of the students and questions of the application. . As a disadvantage, if we need to show an example, it is local and can be used as a single user. The application can be developed.
 
 ***
-
+## Tools
 ### Phyton
 Python is an object- acquainted, illuminative, unitary( modular) and interactive high- position programming language.Simple syntax grounded on indentations makes the language easier to learn and keep in mind. This gives it the point of being a language in which programming can be started without wasting time with the details of the syntax. One of the main reasons why we chose this programming language is its modular structure, it supports the class string( system) and all kinds of data field input. This is because it can work on nearly any platform.( Unix, Linux, Mac, Windows, Amiga, Symbian). The purpose of using this language in the design is to calculate the earnings and yields of the stored data. It's aimed to use the Qt library to produce a desktop operation. There are also other libraries and helpful tools available in the references section.
 
