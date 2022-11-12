@@ -1,12 +1,20 @@
+### Advantage & Disadvantage  
+  All work for which students are graded during the learning period must be preserved. For this, it will be safer and easier to back up school data with the transition to digital. The success rate of the course will be determined by displaying the correct - incorrect ratios of the students and questions of the application. . As a disadvantage, if we need to show an example, it is local and can be used as a single user. The application can be developed.
+
+***
+
 ### Database
-What is database? Database is basically an environment where data is stored on a local computer or server. Databases are designed to ensure that data is secure, organized and easily accessible. In this project, the system needs a database to securely store and protect the data entered in excel. We decided to use ……… It will be used to store the data entered as a database priority in the project. When requested, it will transmit the data in its storage to the program and the program will generate a report according to the given values. 
+  What is database? Database is basically an environment where data is stored on a local computer or server. Databases are designed to ensure that data is secure, organized and easily accessible. In this project, the system needs a database to securely store and protect the data entered in excel. We decided to use ……… It will be used to store the data entered as a database priority in the project. When requested, it will transmit the data in its storage to the program and the program will generate a report according to the given values. 
 
-## Conclusion
-The Academic and Student Assessment Platform (ASAP) is designed to provide easier and more regular outputs of the data requested by the MUDEK. First of all, after the teachers enter the data from exams, assignments, quizzes and finals into the designed excel, these excel files are loaded into the program and the program saves the data to the database. After the program has successfully saved the data to the database, the processed version of this data is given as excel or word documentation if desired. In this way, schools will be able to prepare the data requested by the MUDEK institution from the schools more easily and quickly.
+### Excel
+  Microsoft Excel is a spreadsheet program available for both Windows and Mac OS X platforms, created by the Microsoft company for the purpose of creating spreadsheets. We chose excel to use in-app input output data. We planned to export the data to excel application for more convenient and legible listing. Student and course reports will be displayed with templates on excel.
 
-## Advantage & Disadvantage  
-All work for which students are graded during the learning period must be preserved. For this, it will be safer and easier to back up school data with the transition to digital. The success rate of the course will be determined by displaying the correct - incorrect ratios of the students and questions of the application. . As a disadvantage, if we need to show an example, it is local and can be used as a single user. The application can be developed.
+***
 
-## Excel
-Microsoft Excel is a spreadsheet program available for both Windows and Mac OS X platforms, created by the Microsoft company for the purpose of creating spreadsheets. We chose excel to use in-app input output data. We planned to export the data to excel application for more convenient and legible listing. Student and course reports will be displayed with templates on excel.
+### Conclusion
+  The Academic and Student Assessment Platform (ASAP) is designed to provide easier and more regular outputs of the data requested by the MUDEK. First of all, after the teachers enter the data from exams, assignments, quizzes and finals into the designed excel, these excel files are loaded into the program and the program saves the data to the database. After the program has successfully saved the data to the database, the processed version of this data is given as excel or word documentation if desired. In this way, schools will be able to prepare the data requested by the MUDEK institution from the schools more easily and quickly.
+
+
+
+
 
