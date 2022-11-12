@@ -1,3 +1,8 @@
+### Abstract
+In our department examinations, quiz, assignment, and tools to help you measure the results of scholars left on the paper, there's extremely important for this data, connection, and preceptors of having to manually calculate Collection section, taking into account the asked thing was reached to test whether the data and the computation of the earnings determined the chance of success is getting an extremely large problem. Considering this situation, it's aimed to work successfully and in the asked direction of this design by using Excel, Word, python and database and it's aimed to reduce the difficulties endured by our department preceptors. It's aimed to reuse the data with Excel, calculate the asked results with Python, produce the asked reports with word, keep these data reliably with the database and use these tools to make the system work as a whole. In this report, we examine the significance of the design to be created, the sense of the tools we will use, the working system and affiliated studies.
+
+***
+
 ### Advantage & Disadvantage  
   All work for which students are graded during the learning period must be preserved. For this, it will be safer and easier to back up school data with the transition to digital. The success rate of the course will be determined by displaying the correct - incorrect ratios of the students and questions of the application. . As a disadvantage, if we need to show an example, it is local and can be used as a single user. The application can be developed.
 
