@@ -1,4 +1,4 @@
-## Database
+### Database
 What is database? Database is basically an environment where data is stored on a local computer or server. Databases are designed to ensure that data is secure, organized and easily accessible. In this project, the system needs a database to securely store and protect the data entered in excel. We decided to use ……… It will be used to store the data entered as a database priority in the project. When requested, it will transmit the data in its storage to the program and the program will generate a report according to the given values. 
 
 ## Conclusion
