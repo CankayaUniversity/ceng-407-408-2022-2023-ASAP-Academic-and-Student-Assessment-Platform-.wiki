@@ -1,4 +1,4 @@
-# 1 INTRODUCTION
+# 1. INTRODUCTION
 
 ## 1.1 PURPOSE OF THE DOCUMENT
 This document contains all the information about the Academic and Student Assessment Platform. This document also provides the mathematical calculations of the datas, data reletionship between files, example & sample excel files to be developed and generated from the platform.
