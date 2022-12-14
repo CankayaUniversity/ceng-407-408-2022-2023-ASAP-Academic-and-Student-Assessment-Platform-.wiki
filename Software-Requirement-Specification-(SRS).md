@@ -8,6 +8,6 @@ With this project we aim to reduce time and effort needed to collect course data
 
 ## 1.3 GLOSSARY
 
-# 2 OVERALL DESCRIPTION
+# 2. OVERALL DESCRIPTION
 
 ...
