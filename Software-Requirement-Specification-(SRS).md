@@ -8,6 +8,32 @@ With this project we aim to reduce time and effort needed to collect course data
 
 ## 1.3 GLOSSARY
 
+## 1.4 Overview of the Document
+
 # 2. OVERALL DESCRIPTION
+
+## 2.1 Product Perspective
+
+### 2.1.1 Development Methodology
+
+## 2.2 User Characteristics
+
+# 3.Requirements Specification
+## 3.1 External Interface Requirements
+### 3.1.1 User Interfaces
+### 3.1.2 Hardware Interfaces
+### 3.1.3 Software Interfaces
+### 3.1.4 Comminication Interfaces
+## 3.2 Functional Requirements
+Use Cases
+## 3.3 Performance Requirement
+## 3.4 Software System Attributes
+### 3.4.1 Portability
+### 3.4.2 Performance
+### 3.4.3 Usabilitiy
+### 3.4.4 Adaptability
+### 3.4.5 Scalability
+## 3.5 Safety Requirement
+## 3.6 DFD
 
 ...
