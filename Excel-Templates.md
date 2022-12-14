@@ -1,5 +1,5 @@
 # Excel Template for lectures
-## v0.6
+## [v0.6](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/a45f48fb5db65d3a83684d45603b1679dd611038/Excel%20Templates/V0.6.xlsx)
 * Added READ-ME page.
 > 1. This page is designed as a guide for teachers.
 > 2. Tables and graphs explained.
@@ -28,7 +28,7 @@ B)MAIN page
 >2. Some nomenclature is confusing.
 
 ***
-## v0.5
+## [v0.5](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/a45f48fb5db65d3a83684d45603b1679dd611038/Excel%20Templates/V0.5.xlsx)
 * The MAIN page has been updated.
 > 1. A table has been added for the DÇ-PÇ relationship. When the data in the table is marked in the checkbox, it is written in the cells next to it and these calculate the total PÇ contribution.
 
@@ -36,7 +36,7 @@ B)MAIN page
 A)MAIN page
 > 1. DÇ -student gets confused when trying to use the bell curve and gives wrong results. (Since notes must be ordered from smallest to largest / largest to smallest to use the bell curve.)
 ***
-## v0.4
+## [v0.4](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/a45f48fb5db65d3a83684d45603b1679dd611038/Excel%20Templates/V0.4.xlsx)
 * The MAIN page has been updated.
 > 1. Added special conditions to some cells.
 > 2. Almost all of the data in the MAIN table is updated automatically.
@@ -64,7 +64,7 @@ A)MAIN page
 A)MAIN page
 > 1. DÇ -student gets confused when trying to use the bell curve and gives wrong results. (Since notes must be ordered from smallest to largest / largest to smallest to use the bell curve.)
 ***
-## v0.3
+## [v0.3](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/a45f48fb5db65d3a83684d45603b1679dd611038/Excel%20Templates/V0.3.xlsx)
 * The MAIN page has been updated.
 > 1. Added special conditions to some cells.
 > 2. General DÇ table added.
@@ -82,7 +82,7 @@ A)MAIN page
 
 ***
 
-## v0.2
+## [v0.2](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/a45f48fb5db65d3a83684d45603b1679dd611038/Excel%20Templates/V0.2.xlsx)
 * The MAIN page has been completely redesigned.
 >  1. Added tables and bell curve. Added some formulas.
 >  2. Added Letter Grade Range.
@@ -90,5 +90,5 @@ A)MAIN page
 
 ***
 
-## v0.1 (First Prototype)
+## [v0.1](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/a45f48fb5db65d3a83684d45603b1679dd611038/Excel%20Templates/V0.1.xlsx) (First Prototype)
 * This document was the first thoughts of the excel template. This template is very unstable , messy and faulty.
