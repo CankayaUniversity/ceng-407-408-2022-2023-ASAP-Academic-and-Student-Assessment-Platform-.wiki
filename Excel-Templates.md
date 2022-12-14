@@ -1,6 +1,94 @@
 # Excel Template for lectures
-## V0.2
+## v0.6
+* Added READ-ME page.
+> 1. This page is designed as a guide for teachers.
+> 2. Tables and graphs explained.
+> 3. The relationship between some tables is explained.
+> 4. It was explained which tables and cells should be filled by the teachers.
 
+* The MAIN Page has been updated.
+> 1. They are improved by adding names to the top of the tables.
+> 2. The appearance of tables and cells has changed according to the instructions in the READ-ME page.
+> 3. Added axis names for the bell curve and added student numbers to the points.
+> 4. Formulas have been improved.
 
-## v 0.1 (First Prototype)
-This document was the first thoughts of the excel template. This template is very unstable , messy and faulty.
+* The MIDTERM page has been updated.
+> 1. The appearance of tables and cells has changed according to the instructions in the READ-ME page.
+> 2. Added axis names for the bell curve and added student numbers to the points.
+
+* The FINAL , LAB and HOMEWORK pages have also been adjusted and updated according to the changes in the MIDTERM page.
+
+* Known Issues:
+
+ A)README page
+> 1. Formulas for some cells are missing and unexplained.
+
+B)MAIN page
+> 1. DÇ -student gets confused when trying to use the bell curve and gives wrong results. (Since notes must be ordered from smallest to largest / largest to smallest to use the bell curve.)
+>2. Some nomenclature is confusing.
+
+***
+## v0.5
+* The MAIN page has been updated.
+> 1. A table has been added for the DÇ-PÇ relationship. When the data in the table is marked in the checkbox, it is written in the cells next to it and these calculate the total PÇ contribution.
+
+* Known Issues:
+A)MAIN page
+> 1. DÇ -student gets confused when trying to use the bell curve and gives wrong results. (Since notes must be ordered from smallest to largest / largest to smallest to use the bell curve.)
+***
+## v0.4
+* The MAIN page has been updated.
+> 1. Added special conditions to some cells.
+> 2. Almost all of the data in the MAIN table is updated automatically.
+> 3. Fixed and improved some formulas.
+> 4. DÇ - student relationship table has been updated. It can now retrieve data from subpages.
+> 5. Student grades are updated automatically from other pages. Related processes are also running smoothly.
+
+* The MIDTERM page has been updated.
+> 1. The formulas have been changed to automatically update the data on the MAIN page.
+> 2. Some formulas have been linked to the MAIN page.
+
+* The FINAL page has been updated according to the changes in the MIDTERM page.
+
+* Added LAB page.
+> 1. All necessary tables have been added.
+> 2. Added bell curve.
+> 3. Some formulas have been linked to the MAIN page.
+
+* Added HOMEWORK page.
+> 1. All necessary tables have been added.
+> 2. Added bell curve.
+> 3. Some formulas have been linked to the MAIN page.
+
+* Known Issues:
+A)MAIN page
+> 1. DÇ -student gets confused when trying to use the bell curve and gives wrong results. (Since notes must be ordered from smallest to largest / largest to smallest to use the bell curve.)
+***
+## v0.3
+* The MAIN page has been updated.
+> 1. Added special conditions to some cells.
+> 2. General DÇ table added.
+> 3. Added DÇ table with points.
+> 4. A table has been added for the relationship between OD and student, but the table has not been filled.
+
+* The MIDTERM page has been updated.
+> 1. Tables added.
+> 2. Formulas were placed where necessary in the tables.
+> 3. Added table for DÇ definition.
+> 4. A table has been added to match DÇ and midterm questions with certain scores.
+> 5. Added bell curve.
+
+* The FINAL page was designed using the tables and data on the MIDTERM page.
+
+***
+
+## v0.2
+* The MAIN page has been completely redesigned.
+>  1. Added tables and bell curve. Added some formulas.
+>  2. Added Letter Grade Range.
+>  3. Added Grading Constraints.
+
+***
+
+## v0.1 (First Prototype)
+* This document was the first thoughts of the excel template. This template is very unstable , messy and faulty.
