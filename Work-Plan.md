@@ -1,5 +1,5 @@
 This is our work plan for project.
 
-![image](https://user-images.githubusercontent.com/92437764/207658173-a29381c0-094d-4f13-93e3-086b8c4bca10.png)
+![image](https://user-images.githubusercontent.com/92437764/207658329-b8a450e0-2181-4d22-88ac-3d5f00e66b50.png)
 
 https://docs.google.com/spreadsheets/d/1k7OWpht9uO0kD7f4XGKFgV4FysgH20KJNcyf62uGglM/edit?usp=sharing
