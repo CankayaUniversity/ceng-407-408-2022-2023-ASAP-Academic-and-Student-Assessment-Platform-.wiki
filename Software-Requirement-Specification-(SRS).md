@@ -32,6 +32,15 @@ With this project we aim to reduce time and effort needed to collect course data
 ### 3.1.1 User Interfaces
 ### 3.1.2 Hardware Interfaces
 ### 3.1.3 Software Interfaces
+In our project,
+	We use Excel to collect data, perform necessary operations and obtain meaningful data .
+	We use Python to use the meaningful data obtained, process it and create our desktop application.	 		We use Database to store the obtained data. 
+	Finally, we use Microsoft to generate the desired result report. .
+
+
+
+
+
 ### 3.1.4 Comminication Interfaces
 ## 3.2 Functional Requirements
 Use Cases
