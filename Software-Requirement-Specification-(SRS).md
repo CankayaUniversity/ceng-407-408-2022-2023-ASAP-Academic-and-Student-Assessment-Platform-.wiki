@@ -18,10 +18,23 @@ With this project we aim to reduce time and effort needed to collect course data
 | User interface | users interact with a computer program or system. |
 
 ## 1.4 Overview of the Document
+The next chapter, the Overall Description section, of this document gives an overview of the functionality of the product. It describes the informal requirements and is used to establish a context for the technical requirements specification.
+
+The third chapter, Requirements Specification section, of this document is written primarily for the developers and describes in technical terms the details of the functionality of the product that includes its features, performance, requirements plans.
 
 # 2. OVERALL DESCRIPTION
 
 ## 2.1 Product Perspective
+
+The Academic and Student Assessment Platform provides a simple mechanism for teachers to keep students' data more securely and make it more reliable.
+The following are the main features that are included in The Academic and Student Assessment Platform
+
+* Cross platform support: Offers operating support for most of the known and commercial operating systems because of written in Python programming language.
+* User account:  ## The platform allows the teacher to use their given accounts by the system admin and provide features of updating and viewing profiles.
+* Excel Template: After you enter the desired data into the program, the program gives you an excel template and wants you to fill it out.
+* Database: After the data received according to the Excel template are entered into the system, the system securely stores it on a local database.
+* Uploading excel to system: In order for the data to be recorded in the system, the data in excel must be uploaded to the system.
+
 
 ### 2.1.1 Development Methodology
 
