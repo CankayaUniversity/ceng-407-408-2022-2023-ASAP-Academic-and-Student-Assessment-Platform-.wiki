@@ -1,5 +1,8 @@
 # Excel Template for lectures
 Please note that the data used in these tables contains randomly generated numbers. None of these data belong to real students.
+
+## v0.7 /Currently on development/
+
 ## [v0.6](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/a45f48fb5db65d3a83684d45603b1679dd611038/Excel%20Templates/V0.6.xlsx)
 * Added READ-ME page.
 > 1. This page is designed as a guide for teachers.
