@@ -43,6 +43,7 @@ The following are the main features that are included in The Academic and Studen
 # 3.Requirements Specification
 ## 3.1 External Interface Requirements
 ### 3.1.1 User Interfaces
+The user interface of the platform will be easy to use and understandable. Since it is designed for teachers and the general language of instruction at Çankaya University is English, the interface language is English. In addition, the user is expected to know how to use computers and the internet and to know how to use Microsoft Office Excel.
 ### 3.1.2 Hardware Interfaces
 ### 3.1.3 Software Interfaces
 In our project,<br>
@@ -59,7 +60,8 @@ In our project,<br>
 Use Cases
 ## 3.3 Performance Requirement
 ## 3.4 Software System Attributes
-### 3.4.1 Portability
+### 3.4.1 Portability and Security
+Since the system works on a local database within the school, it will be accessible and secure only to teachers and database administrators from within the school. However, since the system is designed for Çankaya University and as a student grading system, it is not expected to be used for a different purpose.
 ### 3.4.2 Performance
 ### 3.4.3 Usabilitiy
 ### 3.4.4 Adaptability
