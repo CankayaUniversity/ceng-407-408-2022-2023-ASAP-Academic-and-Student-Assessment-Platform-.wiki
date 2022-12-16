@@ -64,6 +64,7 @@ Use Cases
 Since the system works on a local database within the school, it will be accessible and secure only to teachers and database administrators from within the school. However, since the system is designed for Çankaya University and as a student grading system, it is not expected to be used for a different purpose.
 ### 3.4.2 Performance
 ### 3.4.3 Usabilitiy
+With the ASAP(Academic-and-Student-Assessment-Platform) project, our teachers will be able to collect, compile, sort lesson data and perform mathematical calculations more easily. In addition, authorized persons will be able to read and edit this provided data and use its data, tables and graphs for use when necessary.
 ### 3.4.4 Adaptability
 ### 3.4.5 Scalability
 ## 3.5 Safety Requirement
