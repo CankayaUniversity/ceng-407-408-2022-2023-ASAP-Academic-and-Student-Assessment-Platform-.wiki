@@ -37,9 +37,10 @@ The following are the main features that are included in The Academic and Studen
 
 
 ### 2.1.1 Development Methodology
-We thought about developing the project using the waterfall methodology. Waterfall methodology is a linear, sequential project management process.There are several basic principles of the waterfall method. The two principles that are the reason for choosing this methodology are as follows:
+We thought about developing the project using the waterfall methodology. Waterfall methodology is a linear, sequential project management process. There are several basic principles of the waterfall method. The two principles that are the reason for choosing this methodology are as follows:
   1. Each stage must be completed before the other begins.
   2. The project requirements should be determined with the whole before the project starts to be developed.
+These two reasons, which attach importance to the planned, error-free and disciplined development of the project, were a big factor in our selection.
 ## 2.2 User Characteristics
 
 # 3.Requirements Specification
