@@ -68,6 +68,6 @@ With the ASAP(Academic-and-Student-Assessment-Platform) project, our teachers wi
 ### 3.4.4 Adaptability
 ### 3.4.5 Scalability
 ## 3.5 Safety Requirement
-## 3.6 DFD
+
 
 ...
