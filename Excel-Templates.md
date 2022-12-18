@@ -1,7 +1,7 @@
 # Excel Template for lectures
 Please note that the data used in these tables contains randomly generated numbers. None of these data belong to real students.
 
-## v0.7 
+## [v0.7](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/923e980013b99e5d9427f5858ce6b492784c4ec2/Excel%20Templates/V0.7.xlsx)
 * Fixed formulas related to MAIN and subpages. These were buggy in V0.6 and below. (It was giving this error because of the file link.)
 * The READ-ME Page has been updated.
 > 1. Updated some information about some specific tables.
