@@ -60,7 +60,7 @@ In our project,<br>
 
 ### 3.1.4 Comminication Interfaces
 ## 3.2 Functional Requirements
-![image](https://user-images.githubusercontent.com/92437764/208300761-6cc3be32-dbae-44e7-9ec8-687a0bffd21a.png)
+![Ekran23 Alıntısı](https://user-images.githubusercontent.com/92437764/208301076-82b4a44f-1e8c-4911-9e24-1bcf62f6b8ef.JPG)
 ![image](https://user-images.githubusercontent.com/92437764/208300774-d4a553a9-57e3-4e4b-bee6-a97318ed2f37.png)
 ![image](https://user-images.githubusercontent.com/92437764/208300927-256690c1-a705-495f-9b80-95d5a486e63b.png)
 
