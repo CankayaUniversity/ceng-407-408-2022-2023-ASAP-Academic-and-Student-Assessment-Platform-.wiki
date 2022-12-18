@@ -1,7 +1,23 @@
 # Excel Template for lectures
 Please note that the data used in these tables contains randomly generated numbers. None of these data belong to real students.
 
-## v0.7 /Currently on development/
+## v0.7 
+* Fixed formulas related to MAIN and subpages. These were buggy in V0.6 and below. (It was giving this error because of the file link.)
+* The READ-ME Page has been updated.
+> 1. Updated some information about some specific tables.
+> 2. Some cells have been explained with a mathematical formula.
+> 3. Removed a warning about the curve bell showing wrong results.
+
+* The MAIN Page has been updated.
+> 1. Total number of dç is increased. (was 4-> now 10)
+> 2. Updated DÇ-PÇ table.
+> 3. Fixed a issue : Now the DÇ-PÇ table gets the relevant data from the subpages correctly.
+> 4. Some minor improvements.
+
+* All Sub-Pages excluding MAIN & READ-ME was updated.
+> 1. Updated the number of dç. (was 4-> now 10)
+> 2. Updated all tables according to the number of dç.
+> 3. Deleted "Ders Çıktısı Katsayısı" & "Kalan Ders Çıktısı Katsayısı" column from the DÇ table. And updated formulas according to it.
 
 ## [v0.6](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/a45f48fb5db65d3a83684d45603b1679dd611038/Excel%20Templates/V0.6.xlsx)
 * Added READ-ME page.
@@ -73,7 +89,7 @@ A)MAIN page
 > 1. Added special conditions to some cells.
 > 2. General DÇ table added.
 > 3. Added DÇ table with points.
-> 4. A table has been added for the relationship between OD and student, but the table has not been filled.
+> 4. A table has been added for the relationship between DÇ and student, but the table has not been filled.
 
 * The MIDTERM page has been updated.
 > 1. Tables added.
