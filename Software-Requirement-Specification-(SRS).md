@@ -61,8 +61,8 @@ In our project,<br>
 ### 3.1.4 Comminication Interfaces
 ## 3.2 Functional Requirements
 ![image](https://user-images.githubusercontent.com/92437764/208301118-0e0d723d-d892-4027-ad10-4029ff81b585.png)
-![image](https://user-images.githubusercontent.com/92437764/208300774-d4a553a9-57e3-4e4b-bee6-a97318ed2f37.png)
-![image](https://user-images.githubusercontent.com/92437764/208300927-256690c1-a705-495f-9b80-95d5a486e63b.png)
+![image](https://user-images.githubusercontent.com/92437764/208301142-9fbd58c9-e8a3-4eab-9a12-cdd6ef9cda2f.png)
+![image](https://user-images.githubusercontent.com/92437764/208301175-44410731-872a-4714-9c3e-3cc52f68e2c2.png)
 
 
 ## 3.3 Performance Requirement
