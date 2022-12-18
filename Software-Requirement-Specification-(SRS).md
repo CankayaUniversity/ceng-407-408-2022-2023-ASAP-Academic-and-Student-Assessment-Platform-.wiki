@@ -60,7 +60,7 @@ In our project,<br>
 
 ### 3.1.4 Comminication Interfaces
 ## 3.2 Functional Requirements
-3.2.1 Use Case Diagrams
+# 3.2.1 Use Case Diagrams
 ![image](https://user-images.githubusercontent.com/92437764/208301118-0e0d723d-d892-4027-ad10-4029ff81b585.png)
 ![image](https://user-images.githubusercontent.com/92437764/208301222-7415e1ce-85d6-431a-b481-46572098174f.png)
 ![image](https://user-images.githubusercontent.com/92437764/208301238-512c5a81-37cf-4522-a08a-2be91933d1ee.png)
