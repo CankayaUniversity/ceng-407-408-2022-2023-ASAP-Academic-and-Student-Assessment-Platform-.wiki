@@ -48,6 +48,7 @@ We thought about developing the project using the waterfall methodology. Waterfa
 ### 3.1.1 User Interfaces
 The user interface of the platform will be easy to use and understandable. Since it is designed for teachers and the general language of instruction at Çankaya University is English, the interface language is English. In addition, the user is expected to know how to use computers and the internet and to know how to use Microsoft Office Excel.
 ### 3.1.2 Hardware Interfaces
+This application works on all devices based on Windows and Linux.
 ### 3.1.3 Software Interfaces
 In our project,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;	We use Microsoft-Excel to collect data, perform necessary operations and obtain meaningful data .<br>
