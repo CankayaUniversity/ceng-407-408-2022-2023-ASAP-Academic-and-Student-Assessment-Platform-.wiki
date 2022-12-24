@@ -121,6 +121,53 @@ In our project,<br>
 | Postconditions | Authentication service will be successful.
 | Exceptions | If the user can’t authenticate, authentication service will not be successful.
 
+| Use Case Name | Add Course
+| --- | --- |
+| Actor | System, Admin
+| Description | This use case allows admin to create course templates with their respective excel file. 
+| Precondition | Admin must be logged on.
+| Scenario | Admin will open the related page to add a course.
+|          | Admin will select/ enter the related requirements. (Course lecturer, dç-pç table info)
+|          | Based on admin’s inputs system will inform the user to fill the required data to generate a excel file.
+| Postconditions | Admin will create a course structure to be filled by other user(s). Excel file will be created within chosen requirements.
+
+| Use Case Name | Update Course
+| --- | --- |
+| Actor | System, Admin
+| Description | This use case allows admin to update the excel files/ datas that are unavailable for the users. 
+| Precondition | Admin must be logged on. Database must have required course to edit.
+| Scenario | Admin will open the related page to update a course.
+|          | Admin will select/enter a course name and year.
+|          | Based on admins input system will search the related file/data.
+|          | System will retrieve the data/file to the admin to edit.
+|          | Admin will edit the data/file and save the changes.
+|          | System will save the related changes and update the database.
+| Postconditions | Admin will update the course and make the necessary changes.
+
+| Use Case Name | Delete Course
+| --- | --- |
+| Actor | System, Admin
+| Description | This use case allows admin to delete faulty/wrong data from the database and erase the excel file related to it. 
+| Precondition | Admin must be logged on. Database must have required course to delete.
+| Scenario | Admin will open the related page to delete a course.
+|          | Admin will select/enter a course name and year.
+|          | Based on admins input system will search the related file/data.
+|          | System will ask a confirmation to delete the related file twice.
+|          | Admin will confirm the confirmations.
+|          | System will delete the data from the database.
+| Postconditions | Admin will delete the course  and related excel file.
+
+| Use Case Name | Review Course
+| --- | --- |
+| Actor | System, Admin
+| Description | This use case allows admin to review the course info and their respective excel file.
+| Precondition | Admin must be logged on. Database must have required course to review.
+| Scenario | Admin will open the related page to review a course.
+|          | Admin will select/enter a course name and year.
+|          | Based on admins input system will search the related file/data.
+|          | Admin will be able to see the related data and excel file.
+| Postconditions | Admin will see the course  and related excel file information.
+
 ## 3.3 Performance Requirement
 ## 3.4 Software System Attributes
 ### 3.4.1 Portability and Security
