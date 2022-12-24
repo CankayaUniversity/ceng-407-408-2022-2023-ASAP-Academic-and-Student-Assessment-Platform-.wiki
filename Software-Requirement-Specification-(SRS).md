@@ -69,6 +69,7 @@ In our project,<br>
 
 ### 3.2.2 Use Cases
 | Use Case Name | Login
+| --- | --- |
 | Actor | User
 | Description | If the user enters the login username and password correctly, system will allow to user enter the platform.
 | Precondition | Username and password must be created by the system.
@@ -78,6 +79,47 @@ In our project,<br>
 | Postconditions | User will access the platform.
 | Exceptions | If the user enters her/his username and password incorrect, system will trigger login warning and re allow to enter her/his username and password.
 
+| Use Case Name | Forgot Password
+| --- | --- |
+| Actor | User
+| Description | If user forgot his password, this function will be triggered and system sends the authentication to the user. When the user authenticate himself, system will allow to the user to change her/his password again.
+| Precondition | User must be created by the system.
+| Scenario | User is going to press forgot password button and enters her/his username.
+|	   | System will going to send an authentication for the user.
+|          | User will be authenticate himself to the system.	
+|          | When the authentication will be successful system will allow to user change her/his password.
+| Postconditions | User’s password will be changed and allow to enter the system.
+| Exceptions | If the user will not authenticate himself system will not allow to change her/his password.
+
+| Use Case Name | View Admin Panel
+| --- | --- |
+| Actor | User
+| Description | If the user is and admin when login was successful system will allow to enter the admin panel.
+| Precondition | User’s role must be an admin.
+| Scenario | When login was successful system will be recognise him and will allow to enter the admin panel.
+| Postconditions | User will be access to the admin panel.
+| Exceptions | If the user was not an admin system will not allow to enter the admin panel.
+
+| Use Case Name | View User Panel
+| --- | --- |
+| Actor | User
+| Description | User will be enter the user panel which is the main screen for this platform.
+| Precondition | User must be logged in.
+| Scenario | When user successfully logged in to the system, system will allow to the user to access the user panel.
+| Postconditions | User will be access to the user panel.
+| Exceptions | If the user was not successfully logged in system will not allow to the user to view user panel.
+
+| Use Case Name | Authentication
+| --- | --- |
+| Actor | IT Administrator
+| Description | When user tries to enter to the platform system will be send an authentication himself to authenticate.
+| Precondition | User must be created.
+| Scenario | User tries to login and enter her/his username and password correctly.
+|          | Authentication system will be trigger.
+|          | System will send authentication to the user.
+|          | User will authenticate.
+| Postconditions | Authentication service will be successful.
+| Exceptions | If the user can’t authenticate, authentication service will not be successful.
 
 ## 3.3 Performance Requirement
 ## 3.4 Software System Attributes
