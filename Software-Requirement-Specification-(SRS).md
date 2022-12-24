@@ -121,6 +121,58 @@ In our project,<br>
 | Postconditions | Authentication service will be successful.
 | Exceptions | If the user can’t authenticate, authentication service will not be successful.
 
+| Use Case Name | Input Data
+| --- | --- |
+| Actor | User
+| Description | User inputs the data in excel into the system to perform the operation.
+| Precondition | User must be authorized.
+| Scenario | User runs Microsoft-excel
+|          | User inputs enter the necessary data in empty lines in the Microsoft-excel interface.
+| Postconditions | Data's successfully inputted the excel.
+| Exceptions | If the entered data is not in the expected format, user receives a warning error.
+
+| Use Case Name | Make Graph
+| --- | --- |
+| Actor | Microsoft Excel-System
+| Description | Creating a graph of the input.
+| Precondition | User must be inputted the data.
+| Scenario | The entered data is processed.
+|          | Outputs are obtained from the processed data.
+|          | The graph is formed with the obtained outputs.
+| Postconditions | Graph will successfully made.
+| Exceptions | If the data is not entered in the desired format, the graph does not occur.
+
+| Use Case Name | Calculate Data
+| --- | --- |
+| Actor | Excel-System
+| Description | The operations required by the user are performed.
+| Precondition | User must be inputted the data.
+| Scenario | The entered data is processed.
+|          | Mathematical calculation of the processed data is performed.
+| Postconditions | Data calculation will made successfully.
+| Exceptions | If the data is not entered in the desired format, error are taken from the calculations.
+
+| Use Case Name | Generate Rules
+| --- | --- |
+| Actor | Excel-System
+| Description | System will make rules for the excel.
+| Precondition | User must be inputted the data
+| Scenario | When user wants to excel file.
+|          | System will make the excel file and the rules for given expressions.
+| Postconditions | Excel file rules will make successfully.
+| Exceptions | If the data is not entered in the desired format, error are taken from the rules.
+
+| Use Case Name | Compile Data
+| --- | --- |
+| Actor | Excel-System
+| Description | Inputted data are compiled in the desired format.
+| Precondition | User must be inputted the data
+| Scenario | The entered data is processed.
+|          | Measurement of the data to be observed in line with the determined purposes.
+|          | According to the variables of interest, determining and recording which styles it has.
+| Postconditions | Data will be successfully compiled.
+| Exceptions | If the data is not entered in the desired format, error are taken from the compiling data.
+
 | Use Case Name | Add Course
 | --- | --- |
 | Actor | System, Admin
