@@ -68,18 +68,15 @@ In our project,<br>
 ![image](https://user-images.githubusercontent.com/92437764/208301346-f7c74358-7906-4b64-ba9f-e89e79009f0d.png)
 
 ### 3.2.2 Use Cases
-
-Use Case Name: Login
-Actor: User
-Description: If the user enters the login username and password correctly, system will allow to user enter the platform.
-Precondition: Username and password must be created by the system.
-Scenario: 
-•	User enters her/his username and password in the login screen.
-•	When the user enters her/his username and password correctly, system will send authentication.
-•	When the user authenticate correctly system will allow to enter the platform.
-
-Postconditions: User will access the platform.
-Exceptions: If the user enters her/his username and password incorrect, system will trigger login warning and re allow to enter her/his username and password.
+| Use Case Name | Login
+| Actor | User
+| Description | If the user enters the login username and password correctly, system will allow to user enter the platform.
+| Precondition | Username and password must be created by the system.
+| Scenario | User enters her/his username and password in the login screen.
+|	   | When the user enters her/his username and password correctly, system will send authentication.
+|          | When the user authenticate correctly system will allow to enter the platform.		
+| Postconditions | User will access the platform.
+| Exceptions | If the user enters her/his username and password incorrect, system will trigger login warning and re allow to enter her/his username and password.
 
 
 ## 3.3 Performance Requirement
