@@ -69,6 +69,19 @@ In our project,<br>
 
 ### 3.2.2 Use Cases
 
+Use Case Name: Login
+Actor: User
+Description: If the user enters the login username and password correctly, system will allow to user enter the platform.
+Precondition: Username and password must be created by the system.
+Scenario: 
+•	User enters her/his username and password in the login screen.
+•	When the user enters her/his username and password correctly, system will send authentication.
+•	When the user authenticate correctly system will allow to enter the platform.
+
+Postconditions: User will access the platform.
+Exceptions: If the user enters her/his username and password incorrect, system will trigger login warning and re allow to enter her/his username and password.
+
+
 ## 3.3 Performance Requirement
 ## 3.4 Software System Attributes
 ### 3.4.1 Portability and Security
