@@ -228,6 +228,7 @@ Since the system works on a local database within the school, it will be accessi
 ### 3.4.3 Usabilitiy
 With the ASAP(Academic-and-Student-Assessment-Platform) project, our teachers will be able to collect, compile, sort lesson data and perform mathematical calculations more easily. In addition, authorized persons will be able to read and edit this provided data and use its data, tables and graphs for use when necessary.
 ### 3.4.4 Adaptability
+Since ASAP (Academic-and-Student-Assessment-Platform) uses phyton, it can easily adapt to the requirements. It is only necessary to define and set the database to be used so that it can perform the necessary operations.
 ### 3.4.5 Scalability
 ## 3.5 Safety Requirement
 
