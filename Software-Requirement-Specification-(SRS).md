@@ -210,7 +210,7 @@ In our project,<br>
 | Postconditions | Admin will delete the course  and related excel file.
 
 | Use Case Name | Review Course
-| --- | --- ||
+| --- | --- |
 | Actor | System, Admin
 | Description | This use case allows admin to review the course info and their respective excel file.
 | Precondition | Admin must be logged on. Database must have required course to review.
