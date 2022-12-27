@@ -220,10 +220,8 @@ In our project,<br>
 |          | Admin will be able to see the related data and excel file.
 | Postconditions | Admin will see the course  and related excel file information.
 
-//
----------------------------------------------------------
 | Use Case Name | Create Report
-| --- | --- ||
+| --- | --- |
 | Actor | User
 | Description | The use case diagram allows create report.
 | Precondition | User must be logged on. Database must have required create report.
@@ -232,7 +230,7 @@ In our project,<br>
 | Postconditions | User will be able to receive reports.
 
 | Use Case Name | Generate Excel
-| --- | --- ||
+| --- | --- |
 | Actor | User
 | Description | This use case diagram allows user to generate the excel info about their content.
 | Precondition | User must be logged into the system. database should be available to request excel data.
@@ -240,7 +238,7 @@ In our project,<br>
 | Postconditions | User will see generated excel files.
 
 | Use Case Name | Edit Report
-| --- | --- ||
+| --- | --- |
 | Actor | User
 | Description | This use case allows diagram allows edit the excel reports.
 | Precondition | User must be logged on.
@@ -248,7 +246,7 @@ In our project,<br>
 | Postconditions | User will have access to the type of excel reports they want.
 
 | Use Case Name | Transfer Data
-| --- | --- ||
+| --- | --- |
 | Actor | User
 | Description | This use case allows admin to review the course info and their respective excel file.
 | Precondition | Admin must be logged on. Database must have required course to review.
@@ -257,8 +255,6 @@ In our project,<br>
 |          | Based on admins input system will search the related file/data.
 |          | Admin will be able to see the related data and excel file.
 | Postconditions | Admin will see the course  and related excel file information.
-
-\\
 
 ## 3.3 Performance Requirement
 ## 3.4 Software System Attributes
