@@ -250,11 +250,72 @@ In our project,<br>
 | Actor | User
 | Description | This use case allows admin to review the course info and their respective excel file.
 | Precondition | Admin must be logged on. Database must have required course to review.
-| Scenario | Admin will open the related page to review a course.
-|          | Admin will select/enter a course name and year.
+| Scenario | User will open the related page to review a course.
+|          | User will select/enter a course name and year.
 |          | Based on admins input system will search the related file/data.
 |          | Admin will be able to see the related data and excel file.
 | Postconditions | Admin will see the course  and related excel file information.
+
+| Use Case Name | Create Excel Report
+| --- | --- |
+| Actor | User
+| Description | When user wants to create excel report, system will generate excel report.
+| Precondition | User needs to want to generate excel report.
+| Scenario | User will open the related page to review a course.
+|          | User will select/enter a course name and year.
+|          | User create excel report.
+| Postconditions | System will generate excel report on request.
+
+| Use Case Name | Create Word Report
+| --- | --- |
+| Actor | User
+| Description | When user wants to create word report, system will generate word report.
+| Precondition | User needs to want to generate word report.
+| Scenario | User will open the related page to review a course.
+|          | User will select/enter a course name and year.
+|          | User create word report.
+| Postconditions | System will generate word report on request..
+
+| Use Case Name | Make Yearly Report
+| --- | --- |
+| Actor | User
+| Description | When the user wants to create an annual report, the system will process the information from the database and create it.
+| Precondition | There must be at least one database belonging to the desired year.
+| Scenario | User will open the related page to review a course.
+|          | User will select/enter a course name and year.
+|          | User requests the system for annual report.
+|          | The system takes the information from the database and reports it to the user.
+| Postconditions | User gets annual report in desired format.
+
+| Use Case Name | Make Course Report
+| --- | --- |
+| Actor | User
+| Description | When you want to create a user course, the system will process the information from the database and create it.
+| Precondition | The specified file must exist in the system.
+| Scenario | User will open the related page to review a course.
+|          | User will select/enter a course name and year.
+|          | User create course report.
+| Postconditions | The report will be created and delivered to the user.
+
+| Use Case Name | Make Teacher Report
+| --- | --- |
+| Actor | User
+| Description | When you want to create a user teacher report, the system will process the information from the database and create it.
+| Precondition | The specified teacher must exist in the system.
+| Scenario | User will open the related page to review a course.
+|          | User will select/enter a course name and year.
+|          | User create teacher report.
+| Postconditions | The report will be created and delivered to the user.
+
+| Use Case Name | Make Student Report
+| --- | --- |
+| Actor | User
+| Description | When you want to create a user student report, the system will process the information from the database and create it.
+| Precondition | The specified student must exist in the system.
+| Scenario | User will open the related page to review a course.
+|          | User will select/enter a course name and year.
+|          | User create student report.
+| Postconditions | The report will be created and delivered to the user.
 
 ## 3.3 Performance Requirement
 ## 3.4 Software System Attributes
