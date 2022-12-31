@@ -63,9 +63,9 @@ In our project,<br>
 ## 3.2 Functional Requirements
 ### 3.2.1 Use Case Diagrams
 ![image](https://user-images.githubusercontent.com/92437764/208301118-0e0d723d-d892-4027-ad10-4029ff81b585.png)
-![image](https://user-images.githubusercontent.com/92437764/208301222-7415e1ce-85d6-431a-b481-46572098174f.png)
-![image](https://user-images.githubusercontent.com/92437764/208301238-512c5a81-37cf-4522-a08a-2be91933d1ee.png)
-![image](https://user-images.githubusercontent.com/92437764/208301346-f7c74358-7906-4b64-ba9f-e89e79009f0d.png)
+![image](https://user-images.githubusercontent.com/92437764/210132747-0e31e285-af12-4284-a528-932e5e4ca257.png)
+![image](https://user-images.githubusercontent.com/92437764/210132755-846678b4-3691-4ac8-a95f-6787d6123674.png)
+![image](https://user-images.githubusercontent.com/92437764/210132758-2348a2aa-77b6-4fc5-a1e5-9514b20c7512.png)
 
 ### 3.2.2 Use Cases
 | Use Case Name | Login
