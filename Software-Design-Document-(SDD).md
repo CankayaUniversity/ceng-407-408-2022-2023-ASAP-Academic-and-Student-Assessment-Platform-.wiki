@@ -8,3 +8,8 @@
 ## 3.2 Activity Diagram
 ## 3.3 Sequance Diagram
 # 4. User interface Design
+## 4.1 Login Page
+## 4.2 Panels Page
+### 4.2.1 Admin Panel
+### 4.2.2 User Panel
+## 4.3 Excel Pages
