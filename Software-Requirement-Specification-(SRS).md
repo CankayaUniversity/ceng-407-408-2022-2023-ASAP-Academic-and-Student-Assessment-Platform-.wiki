@@ -60,6 +60,7 @@ In our project,<br>
 
 
 ### 3.1.4 Comminication Interfaces
+ System will have a database and it will cominucate using phyton. 
 ## 3.2 Functional Requirements
 ### 3.2.1 Use Case Diagrams
 ![image](https://user-images.githubusercontent.com/92437764/208301118-0e0d723d-d892-4027-ad10-4029ff81b585.png)
