@@ -4,7 +4,7 @@
 ***
 
 > <h2>TEAM MEMBERS</h2>
->   Esat YENER - 201811065<br>
+>   * Esat YENER - 201811065<br>
 >   Alperen SÜTÇÜ - 201911058<br>
 >   Emre HASER - 201711407<br>
 >   Aziz Murat CEYHAN - 201711010<br>
