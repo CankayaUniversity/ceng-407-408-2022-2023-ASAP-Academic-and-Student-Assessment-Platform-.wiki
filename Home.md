@@ -22,7 +22,7 @@
 *   <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Work-Plan">​Work Plan</a><br>
 *    <a href = "https://esatyener.wixsite.com/asap">​Web Page</a> <br>
 *    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Software-Requirement-Specification-(SRS)">SRS</a> <br>
-
+*    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Software-Design-Document-(SDD)">SDD</a> <br>
 ***
 
 > [WebPage](https://esatyener.wixsite.com/asap)
