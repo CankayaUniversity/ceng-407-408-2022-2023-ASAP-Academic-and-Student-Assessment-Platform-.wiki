@@ -30,7 +30,7 @@ The Academic and Student Assessment Platform provides a simple mechanism for tea
 The following are the main features that are included in The Academic and Student Assessment Platform
 
 * Cross platform support: Offers operating support for most of the known and commercial operating systems because of written in Python programming language.
-* User account:  ## The platform allows the teacher to use their given accounts by the system admin and provide features of updating and viewing profiles.
+* User account:  The platform allows the teacher to use their given accounts by the system admin and provide features of updating and viewing profiles.
 * Excel Template: After you enter the desired data into the program, the program gives you an excel template and wants you to fill it out.
 * Database: After the data received according to the Excel template are entered into the system, the system securely stores it on a local database.
 * Uploading excel to system: In order for the data to be recorded in the system, the data in excel must be uploaded to the system.
