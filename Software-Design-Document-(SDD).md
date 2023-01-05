@@ -110,11 +110,11 @@ The required gain results can be obtained by entering the required inputs from t
 ![genel not tablosu](https://user-images.githubusercontent.com/116161506/210841606-edbba77b-96fe-424d-ab34-4c0f39945144.png)
 ### 4.3.2 General Graph
 ![graph](https://user-images.githubusercontent.com/116161506/210841891-9db8ba03-2276-4e40-804b-4ee2819efa32.png)
-### 4.3.3 DÇ Table
+### 4.3.3 Student DÇ Table
 ![dc tablosu](https://user-images.githubusercontent.com/116161506/210841693-3ecbbc77-0eb2-415f-b43d-236e941af182.png)
 ### 4.3.4 DÇ-PÇ Table
 ![dc-pc iliski](https://user-images.githubusercontent.com/116161506/210841722-9072e121-3ec6-4280-bde1-0bf09f92c444.png)
 ### 4.3.5 Student Table
 ![ogrenci tablosu](https://user-images.githubusercontent.com/116161506/210841759-a92d3799-a030-4245-a70a-815ae0b1f11c.png)
-### 4.3.6 Student DÇ Table
+### 4.3.6 Question DÇ Table
 ![ogrenci dc ve grafik](https://user-images.githubusercontent.com/116161506/210841946-350c47ba-da74-495a-95df-e57f93ed5519.png)
