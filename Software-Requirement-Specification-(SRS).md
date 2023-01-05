@@ -319,6 +319,7 @@ In our project,<br>
 | Postconditions | The report will be created and delivered to the user.
 
 ## 3.3 Performance Requirement
+A computer based on Windows, Linux or IOS operating system.
 ## 3.4 Software System Attributes
 ### 3.4.1 Portability and Security
 Since the system works on a local database within the school, it will be accessible and secure only to teachers and database administrators from within the school. However, since the system is designed for Çankaya University and as a student grading system, it is not expected to be used for a different purpose.
