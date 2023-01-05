@@ -14,10 +14,13 @@
 | User interface | users interact with a computer program or system. |
 
 # 2. System Overview
+While designing our interfaces, we aimed to be generally understandable and user-friendly. When we try to access our desktop application, the application's login page is displayed first. On this login page, there are 2 different login options for users: admin, teacher. A teacher who does not have authorization can add a user account by talking to the admin. After logging in to the application, the panel page opens according to the user's competence. There is an admin and teacher panel. They can provide access to screens such as reports to be created, course contents, acquisition information entries, student information.
+The required gain results can be obtained by entering the required inputs from the Excel application, and then the data can be transferred to the application and reports can be created. The database is used in the transfer and storage of this data.
+
 # 3. Design Approach
 ## 3.1 Class Diagram
 ## 3.2 Activity Diagram
-## 3.3 Sequance Diagram
+## 3.3 Sequence Diagram
 # 4. User interface Design
 ## 4.1 Login Page
 ## 4.2 Panels Page
