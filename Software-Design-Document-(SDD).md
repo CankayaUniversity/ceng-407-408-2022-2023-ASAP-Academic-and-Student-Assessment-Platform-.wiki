@@ -19,6 +19,8 @@ The required gain results can be obtained by entering the required inputs from t
 
 # 3. Design Approach
 ## 3.1 Class Diagram
+![image](https://user-images.githubusercontent.com/92437764/210841449-644244fa-7eda-485e-b705-ef8f3c29a7fe.png)
+
 ## 3.2 Activity Diagram
 ### 3.2.1 Login
 ![login activity diagram](https://user-images.githubusercontent.com/116161506/210836439-3e38c57c-1204-41a9-976d-cd961dc84b41.png)
