@@ -12,7 +12,7 @@
 ***
 
 > <h2>ADVISOR</h2>
-> -> Prof. Dr. Ahmet COŞAR
+* Prof. Dr. Ahmet COŞAR
 
 ***
 
