@@ -31,6 +31,10 @@ The required gain results can be obtained by entering the required inputs from t
 ![image (4)](https://user-images.githubusercontent.com/116161506/210836959-c787ed96-ba6a-414b-8c5d-f4de683fda7c.png)
 ![image](https://user-images.githubusercontent.com/116161506/210836979-28f33038-ecf8-402a-b0a5-d7f24db90019.png)
 ## 3.3 Sequence Diagram
+![login sequance](https://user-images.githubusercontent.com/116161506/210837383-9cfcdb01-15f9-475d-890e-6e256f6e0fe5.png)
+![forgot password sequance](https://user-images.githubusercontent.com/116161506/210837403-4b8044d1-16c2-452c-b60c-05b21e303164.png)
+![view user panel sequance](https://user-images.githubusercontent.com/116161506/210837416-fe319c97-a9b7-4369-b0bb-a50a1dd1aaf3.png)
+![view admin panel sequance](https://user-images.githubusercontent.com/116161506/210837427-56e614fe-587a-4c66-896a-200419044270.png)
 # 4. User interface Design
 ## 4.1 Login Page
 ![login](https://user-images.githubusercontent.com/116161506/210835172-43429616-3d96-4638-a97b-06a03384cf38.png)
