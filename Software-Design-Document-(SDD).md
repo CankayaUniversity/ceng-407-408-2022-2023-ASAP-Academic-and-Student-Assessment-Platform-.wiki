@@ -34,11 +34,11 @@ The required gain results can be obtained by entering the required inputs from t
 ![image (1)](https://user-images.githubusercontent.com/116161506/210836922-96d406a8-a491-414b-8e71-1723a24460a7.png)
 ### 3.2.7 MakeGraph 
 ![image (2)](https://user-images.githubusercontent.com/116161506/210836939-89ea11e4-a9e5-44d5-9fb8-fd0a98c889fb.png)
-### 3.2.8 CompileData
+### 3.2.8 CalculateData
 ![image (3)](https://user-images.githubusercontent.com/116161506/210836945-495c93cd-2028-4ce4-9188-c1b028a38c78.png)
-### 3.2.9 CalculateData
+### 3.2.9 GenerateRule
 ![image (4)](https://user-images.githubusercontent.com/116161506/210836959-c787ed96-ba6a-414b-8c5d-f4de683fda7c.png)
-### 3.2.10 GenerateRule 
+### 3.2.10 CompileData
 ![image](https://user-images.githubusercontent.com/116161506/210836979-28f33038-ecf8-402a-b0a5-d7f24db90019.png)
 ## 3.3 Sequence Diagram
 ![login sequance](https://user-images.githubusercontent.com/116161506/210837383-9cfcdb01-15f9-475d-890e-6e256f6e0fe5.png)
