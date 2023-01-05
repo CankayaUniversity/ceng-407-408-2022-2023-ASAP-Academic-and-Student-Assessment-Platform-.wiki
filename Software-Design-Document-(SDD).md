@@ -20,15 +20,25 @@ The required gain results can be obtained by entering the required inputs from t
 # 3. Design Approach
 ## 3.1 Class Diagram
 ## 3.2 Activity Diagram
+### 3.2.1 Login
 ![login activity diagram](https://user-images.githubusercontent.com/116161506/210836439-3e38c57c-1204-41a9-976d-cd961dc84b41.png)
+### 3.2.2 ForgotPassword
 ![forgot password activity diagram](https://user-images.githubusercontent.com/116161506/210836454-2c2e3191-5e0e-409d-849d-c234a6ea69f8.png)
+### 3.2.3 ViewUserPanel
 ![view user panel activity diagram](https://user-images.githubusercontent.com/116161506/210836488-b7ab3617-297e-458a-8532-4c9b6c432850.png)
+### 3.2.4 ViewAdminPanel
 ![view admin panel activity diagram](https://user-images.githubusercontent.com/116161506/210836498-5b1e4c00-12ad-4ce0-a0a1-03f394cee19b.png)
+### 3.2.5 Auhentication 
 ![auhentication activity diagram](https://user-images.githubusercontent.com/116161506/210836516-4a4ee58a-b841-4e83-8884-a4c0fcbe4e62.png)
+### 3.2.6 InputData
 ![image (1)](https://user-images.githubusercontent.com/116161506/210836922-96d406a8-a491-414b-8e71-1723a24460a7.png)
+### 3.2.7 MakeGraph 
 ![image (2)](https://user-images.githubusercontent.com/116161506/210836939-89ea11e4-a9e5-44d5-9fb8-fd0a98c889fb.png)
+### 3.2.8 CompileData
 ![image (3)](https://user-images.githubusercontent.com/116161506/210836945-495c93cd-2028-4ce4-9188-c1b028a38c78.png)
+### 3.2.9 CalculateData
 ![image (4)](https://user-images.githubusercontent.com/116161506/210836959-c787ed96-ba6a-414b-8c5d-f4de683fda7c.png)
+### 3.2.10 GenerateRule 
 ![image](https://user-images.githubusercontent.com/116161506/210836979-28f33038-ecf8-402a-b0a5-d7f24db90019.png)
 ## 3.3 Sequence Diagram
 ![login sequance](https://user-images.githubusercontent.com/116161506/210837383-9cfcdb01-15f9-475d-890e-6e256f6e0fe5.png)
