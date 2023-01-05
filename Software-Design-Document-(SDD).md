@@ -44,6 +44,14 @@ The required gain results can be obtained by entering the required inputs from t
 ![image (4)](https://user-images.githubusercontent.com/116161506/210836959-c787ed96-ba6a-414b-8c5d-f4de683fda7c.png)
 ### 3.2.10 MakeGraph 
 ![image](https://user-images.githubusercontent.com/116161506/210836979-28f33038-ecf8-402a-b0a5-d7f24db90019.png)
+###  3.2.11 AddCourse
+![add course ac](https://user-images.githubusercontent.com/66706410/210850174-f729508f-1dd5-4e1c-8615-5599676ba9c7.PNG)
+###  3.2.12 ReviewCourse
+![Review Course ac](https://user-images.githubusercontent.com/66706410/210850289-12aef484-ec06-4403-986b-192fb50eebf0.PNG)
+###  3.2.13 UpdateCourse
+![update course ac](https://user-images.githubusercontent.com/66706410/210850390-59e214ae-e180-4e95-9212-31f7568d4cb3.PNG)
+### 3.2.14 DeleteCourse
+![Delete Course ac](https://user-images.githubusercontent.com/66706410/210850529-091910d4-f1e4-442d-8bcc-77a82667d697.PNG)
 ## 3.3 Sequence Diagram
 ### 3.3.1 Login
 ![login sequance](https://user-images.githubusercontent.com/116161506/210837383-9cfcdb01-15f9-475d-890e-6e256f6e0fe5.png)
