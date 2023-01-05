@@ -105,7 +105,7 @@ The required gain results can be obtained by entering the required inputs from t
 ![edit student report](https://user-images.githubusercontent.com/116161506/210835816-501504d3-9ddf-45c0-ac1f-e0df0dbfd196.png)
 ![transfer data](https://user-images.githubusercontent.com/116161506/210836047-88e05c29-9237-4b97-8f65-56eac8b39181.png)
 ![review course](https://user-images.githubusercontent.com/116161506/210836060-2cc52df9-04fe-42da-a6c5-20db065d2671.png)
-## 4.3 Excel Pages
+## 4.3 [Excel Pages](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Excel-Templates)
 ### 4.3.1 General Table
 ![genel not tablosu](https://user-images.githubusercontent.com/116161506/210841606-edbba77b-96fe-424d-ab34-4c0f39945144.png)
 ### 4.3.2 General Graph
