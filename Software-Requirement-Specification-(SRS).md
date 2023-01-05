@@ -42,6 +42,15 @@ We thought about developing the project using the waterfall methodology. Waterfa
   2. The project requirements should be determined with the whole before the project starts to be developed.<br>
 * These two reasons, which attach importance to the planned, error-free and disciplined development of the project, were a big factor in our selection.
 ## 2.2 User Characteristics
+2.2.1 User
+- User must be an active student or employee (janitor etc.) of Cankaya University.
+- User can be registered by the system and then user can login.
+- User must have internet and computer and know how to use it.
+
+2.2.2 Admin
+-Admin must be a lecturer of Cankaya University.
+-Admin must have a Computer.
+-Admin must have an Internet.
 
 # 3.Requirements Specification
 ## 3.1 External Interface Requirements
