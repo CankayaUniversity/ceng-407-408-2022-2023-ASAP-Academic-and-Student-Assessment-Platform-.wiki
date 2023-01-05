@@ -30,10 +30,10 @@ The required gain results can be obtained by entering the required inputs from t
 ![view admin panel activity diagram](https://user-images.githubusercontent.com/116161506/210836498-5b1e4c00-12ad-4ce0-a0a1-03f394cee19b.png)
 ### 3.2.5 Auhentication 
 ![auhentication activity diagram](https://user-images.githubusercontent.com/116161506/210836516-4a4ee58a-b841-4e83-8884-a4c0fcbe4e62.png)
-### 3.2.6 CalculateData
-![image (1)](https://user-images.githubusercontent.com/116161506/210836922-96d406a8-a491-414b-8e71-1723a24460a7.png)
-### 3.2.7 InputData 
+### 3.2.6 InputData 
 ![image (2)](https://user-images.githubusercontent.com/116161506/210836939-89ea11e4-a9e5-44d5-9fb8-fd0a98c889fb.png)
+### 3.2.7 CalculateData
+![image (1)](https://user-images.githubusercontent.com/116161506/210836922-96d406a8-a491-414b-8e71-1723a24460a7.png)
 ### 3.2.8 GenerateRule
 ![image (3)](https://user-images.githubusercontent.com/116161506/210836945-495c93cd-2028-4ce4-9188-c1b028a38c78.png)
 ### 3.2.9 CompileData 
@@ -41,15 +41,20 @@ The required gain results can be obtained by entering the required inputs from t
 ### 3.2.10 MakeGraph 
 ![image](https://user-images.githubusercontent.com/116161506/210836979-28f33038-ecf8-402a-b0a5-d7f24db90019.png)
 ## 3.3 Sequence Diagram
+### 3.3.1 Login
 ![login sequance](https://user-images.githubusercontent.com/116161506/210837383-9cfcdb01-15f9-475d-890e-6e256f6e0fe5.png)
+### 3.3.2 ForgotPassword
 ![forgot password sequance](https://user-images.githubusercontent.com/116161506/210837403-4b8044d1-16c2-452c-b60c-05b21e303164.png)
+### 3.3.3 ViewUserPanel
 ![view user panel sequance](https://user-images.githubusercontent.com/116161506/210837416-fe319c97-a9b7-4369-b0bb-a50a1dd1aaf3.png)
+### 3.3.4 ViewAdminPanel
 ![view admin panel sequance](https://user-images.githubusercontent.com/116161506/210837427-56e614fe-587a-4c66-896a-200419044270.png)
+### 3.3.5 InputData 
 ![image](https://user-images.githubusercontent.com/92437764/210837739-96654227-6f4e-4800-911c-50d7efdc1dcd.png)
+### 3.3.6 CalculateData
 ![image2](https://user-images.githubusercontent.com/92437764/210837754-eb88d236-26cf-4bc4-972d-8c141a925795.png)
 ![image3](https://user-images.githubusercontent.com/92437764/210837762-0cdf72d1-4842-49b4-a003-24bea4361721.png)
 ![image4](https://user-images.githubusercontent.com/92437764/210838180-890a5733-d3d3-4658-a829-ad55dd90dee5.png)
-
 ![image5](https://user-images.githubusercontent.com/92437764/210837788-4fef73d5-96db-4b9c-9db5-af17c0811ab6.png)
 ![add_course_seq](https://user-images.githubusercontent.com/92437764/210837816-1a226b28-a175-45a0-99a1-e0393d731024.PNG)
 ![Review_Course_seq](https://user-images.githubusercontent.com/92437764/210837832-e10ee125-d4f9-40fc-8c18-bb457ee4cb68.PNG)
