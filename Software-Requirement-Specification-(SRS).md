@@ -339,6 +339,7 @@ With the ASAP(Academic-and-Student-Assessment-Platform) project, our teachers wi
 ### 3.4.4 Adaptability
 Since ASAP (Academic-and-Student-Assessment-Platform) uses phyton, it can easily adapt to the requirements. It is only necessary to define and set the database to be used so that it can perform the necessary operations.
 ### 3.4.5 Scalability
+There is no scalability requirement.
 ## 3.5 Safety Requirement
 The application was designed to be used by a student and teacher, on a computer only. It is not safe for the user if it is not entered from another computer or if it is entered by two different users from the same computer. The user can be blocked, and you can request a reset request from student affairs.
 
