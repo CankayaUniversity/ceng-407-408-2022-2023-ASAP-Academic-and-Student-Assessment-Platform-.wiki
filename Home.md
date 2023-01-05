@@ -3,7 +3,7 @@
 
 ***
 
-> <h2>TEAM MEMBERS</h2>
+> <h2>**TEAM MEMBERS**</h2>
 *    <a href = "https://github.com/EsatYener">Esat Yener - 201811065 </a> <br>
 *   Alperen SÜTÇÜ - 201911058<br>
 *  Emre HASER - 201711407<br>
