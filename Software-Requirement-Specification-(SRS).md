@@ -48,9 +48,9 @@ We thought about developing the project using the waterfall methodology. Waterfa
 - User must have internet and computer and know how to use it.
 
 2.2.2 Admin
--Admin must be a lecturer of Cankaya University.
--Admin must have a Computer.
--Admin must have an Internet.
+- Admin must be a lecturer of Cankaya University.
+- Admin must have a Computer.
+- Admin must have an Internet.
 
 # 3.Requirements Specification
 ## 3.1 External Interface Requirements
