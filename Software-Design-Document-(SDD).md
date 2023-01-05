@@ -35,6 +35,15 @@ The required gain results can be obtained by entering the required inputs from t
 ![forgot password sequance](https://user-images.githubusercontent.com/116161506/210837403-4b8044d1-16c2-452c-b60c-05b21e303164.png)
 ![view user panel sequance](https://user-images.githubusercontent.com/116161506/210837416-fe319c97-a9b7-4369-b0bb-a50a1dd1aaf3.png)
 ![view admin panel sequance](https://user-images.githubusercontent.com/116161506/210837427-56e614fe-587a-4c66-896a-200419044270.png)
+![image](https://user-images.githubusercontent.com/92437764/210837739-96654227-6f4e-4800-911c-50d7efdc1dcd.png)
+![image2](https://user-images.githubusercontent.com/92437764/210837754-eb88d236-26cf-4bc4-972d-8c141a925795.png)
+![image3](https://user-images.githubusercontent.com/92437764/210837762-0cdf72d1-4842-49b4-a003-24bea4361721.png)
+![image5](https://user-images.githubusercontent.com/92437764/210837788-4fef73d5-96db-4b9c-9db5-af17c0811ab6.png)
+![add_course_seq](https://user-images.githubusercontent.com/92437764/210837816-1a226b28-a175-45a0-99a1-e0393d731024.PNG)
+![Review_Course_seq](https://user-images.githubusercontent.com/92437764/210837832-e10ee125-d4f9-40fc-8c18-bb457ee4cb68.PNG)
+![update_course_seq](https://user-images.githubusercontent.com/92437764/210837845-62ddc269-8ea6-4d6e-b225-7a55f7a1c57b.PNG)
+![Delete_Course_seq](https://user-images.githubusercontent.com/92437764/210837864-7df99a1c-0024-4c03-b049-cfa35c311750.PNG)
+
 # 4. User interface Design
 ## 4.1 Login Page
 ![login](https://user-images.githubusercontent.com/116161506/210835172-43429616-3d96-4638-a97b-06a03384cf38.png)
