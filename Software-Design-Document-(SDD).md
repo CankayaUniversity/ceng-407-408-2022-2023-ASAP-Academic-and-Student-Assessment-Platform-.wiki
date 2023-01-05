@@ -38,6 +38,8 @@ The required gain results can be obtained by entering the required inputs from t
 ![image](https://user-images.githubusercontent.com/92437764/210837739-96654227-6f4e-4800-911c-50d7efdc1dcd.png)
 ![image2](https://user-images.githubusercontent.com/92437764/210837754-eb88d236-26cf-4bc4-972d-8c141a925795.png)
 ![image3](https://user-images.githubusercontent.com/92437764/210837762-0cdf72d1-4842-49b4-a003-24bea4361721.png)
+![image4](https://user-images.githubusercontent.com/92437764/210838180-890a5733-d3d3-4658-a829-ad55dd90dee5.png)
+
 ![image5](https://user-images.githubusercontent.com/92437764/210837788-4fef73d5-96db-4b9c-9db5-af17c0811ab6.png)
 ![add_course_seq](https://user-images.githubusercontent.com/92437764/210837816-1a226b28-a175-45a0-99a1-e0393d731024.PNG)
 ![Review_Course_seq](https://user-images.githubusercontent.com/92437764/210837832-e10ee125-d4f9-40fc-8c18-bb457ee4cb68.PNG)
