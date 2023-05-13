@@ -50,7 +50,3 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 | ID  | 5.1  |
 | Purpose| Login to the system. |
 | Requirements | - |
-| Priority  | H |
-| Dependency  |  | 
-
-| Cleanup  | Exit  |
