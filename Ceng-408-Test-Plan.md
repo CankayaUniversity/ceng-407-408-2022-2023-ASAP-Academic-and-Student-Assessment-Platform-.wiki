@@ -48,7 +48,7 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 # 5.Test Design Specifications
 ## 5.1 User Login
 | ID | 5.1 |
-| Purpose | Login to the system. |
+| Purpose | Login to the system |
 | 1.0 | First Version |
 
 | Id  | 5.1 |
