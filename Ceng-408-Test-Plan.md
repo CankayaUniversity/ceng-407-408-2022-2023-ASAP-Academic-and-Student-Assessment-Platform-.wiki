@@ -51,7 +51,7 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 | Purpose| Login to the system. |
 | Requirements | - |
 | Priority  | H |
-| Dependency  |  |
+| Dependency  | - |
 | Procedure  | * Login with the information you registered
               * Redirect to home page upon successful login
               * Try to login with wrong username or password
