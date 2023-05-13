@@ -52,7 +52,7 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 | 1.0 | First Version |
 
 | Id  | 5.1 |
-| Purpose| Login to the system. |
+| Purpose | Login to the system. |
 | Requirements | - |
 | Priority  | H |
 | Dependency  | - |
