@@ -47,9 +47,9 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 * All High and Medium Priority test cases passed.
 # 5.Test Design Specifications
 ## 5.1 User Login
-| Version Number | Description of Changes | Date |
-| --- | --- | --- |
-| 1.0 | First Version | March 2023 |
+| ID   | 5.1 |
+| Purpose | Login to the system. |
+| Requirements  | - |
 
 
 | ID  | 5.1 |
