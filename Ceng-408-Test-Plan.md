@@ -43,5 +43,5 @@ Students' participation in the courses and viewing the course materials will be 
 # 4. Pass/Fail Criteria
 ## 4.1 Exit Criteria
 In this document, “H” refers to the Highest priority, and “M” refers to the Medium priority.
-• 100% of the test cases are executed. 
-• All High and Medium Priority test cases passed.
+* 100% of the test cases are executed. 
+* All High and Medium Priority test cases passed.
