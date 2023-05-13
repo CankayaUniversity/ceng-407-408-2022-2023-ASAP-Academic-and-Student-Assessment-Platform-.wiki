@@ -49,8 +49,6 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ## 5.1 User Login
 | ID   | 5.1 |
 | Purpose | Login to the system. |
-| Requirements  | - |
-
 
 | Id  | 5.1 |
 | Purpose| Login to the system. |
