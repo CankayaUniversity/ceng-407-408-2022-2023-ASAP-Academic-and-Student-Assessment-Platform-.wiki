@@ -47,17 +47,5 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 * All High and Medium Priority test cases passed.
 # 5.Test Design Specifications
 ## 5.1 User Login
-| ID | 5.1 |
-| Purpose | Login to the system. |
-| 1.0 | First Version |
 
-| Id  | 5.1 |
-| Purpose | Login to the system. |
-| Requirements | - |
-| Priority  | H |
-| Dependency  | - |
-| Procedure  | * Login with the information you registered
-              * Redirect to home page upon successful login
-              * Try to login with wrong username or password
-              * Get a correct error message when logging in with invalid login information |
-| Cleanup  | Exit  |
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/422f497a-ad3a-488f-96fb-83b664d4e2ab)
