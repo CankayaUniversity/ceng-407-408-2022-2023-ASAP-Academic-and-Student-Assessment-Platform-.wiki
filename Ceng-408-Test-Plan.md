@@ -48,4 +48,4 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 # 5.Test Design Specifications
 ## 5.1 User Login
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/422f497a-ad3a-488f-96fb-83b664d4e2ab)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/843253c8-dc09-42cd-82da-a746ce2ed106)
