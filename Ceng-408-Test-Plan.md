@@ -33,3 +33,10 @@ A review system will be tested where teachers can share their feedback on course
 It will be tested that teachers can download Excel documents about student grades and performance. It will be checked that the documents are downloaded correctly, that the content of the documents is created correctly and that the documents are downloaded correctly to the teachers' computers.
 ## 2.12 Creating a Lesson and Exporting to Excel 
 It will be tested that teachers can create new lessons and transfer the data of these lessons to Excel documents. The correct creation of the lessons, the correct recording of the data, the correct creation of the Excel document and the correct transfer of the data to the content of the document will be checked.
+# 3. Features not to be tested
+## 3.1 Compatibility of the Application on Different Devices 
+The compatibility of the application on different devices and operating systems will be tested. How the application works on different mobile devices, tablets and desktop computers will be checked.
+## 3.2 Performance of the Application
+The speed, stability and scalability of the application will be tested. It will be checked how the application works in different usage scenarios and how it performs in high traffic and data density.
+## 3.3 Course Participation
+Students' participation in the courses and viewing the course materials will be tested. It will be checked that students log in to the course page with the correct password, view the materials and complete the exams and assignments, view the results and make the grading correctly.
