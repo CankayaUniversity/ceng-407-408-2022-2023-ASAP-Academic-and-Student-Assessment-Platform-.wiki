@@ -40,3 +40,8 @@ The compatibility of the application on different devices and operating systems 
 The speed, stability and scalability of the application will be tested. It will be checked how the application works in different usage scenarios and how it performs in high traffic and data density.
 ## 3.3 Course Participation
 Students' participation in the courses and viewing the course materials will be tested. It will be checked that students log in to the course page with the correct password, view the materials and complete the exams and assignments, view the results and make the grading correctly.
+# 4. Pass/Fail Criteria
+## 4.1 Exit Criteria
+In this document, “H” refers to the Highest priority, and “M” refers to the Medium priority.
+• 100% of the test cases are executed. 
+• All High and Medium Priority test cases passed.
