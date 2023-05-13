@@ -9,3 +9,27 @@ This test plan's goal is to develop an organized process for administering tests
 The use case test plans, test design guidelines, and test cases that match to the test plans are all included in this document.
 ## 1.4. Glossary
 # 2. Features to be tested
+## 2.1 User Login
+The login process of registered users will be tested. It will be tested that users log in with the correct username and password, and receive a correct error message when they try to log in with incorrect information.
+## 2.2  Course Creation
+Teachers' process of creating new courses will be tested. Filling in the required fields such as course name, description and course content correctly and saving the course and creating successfully will be checked.
+## 2.3 Exam Creation: 
+Teachers' process of creating new exams will be tested. Correctly filling in required fields such as quiz name, description, questions and answers and saving the quiz will be checked for successful creation.
+## 2.4  Assignment Creation: 
+Teachers' process of creating new assignments will be tested. Successful creation will be checked by correctly filling in the assignment name, description, deadline, and other required fields and saving the assignment.
+## 2.5 Results and Grading 
+Correct calculation and grading of exam and homework results will be tested. Calculation of correct answers and answers, correct application of scoring methods will be checked.
+## 2.6 Teacher Control Panel
+The correct operation of the control panel, where teachers can perform administrator operations on the application, will be tested. Processes such as teachers managing their classes, creating lessons, quizzes and assignments, and viewing results will be controlled.
+## 2.7  Report Generation
+The ability of teachers to generate reports on class and student performance will be tested. Correct generation of reports, correct implementation of report options, and display of reports in teachers' profiles will be checked.
+## 2.8 Report Editing 
+Teachers' ability to edit the reports they create and customize the report content will be tested. It will be checked that the editing process is done correctly, that the content of the report is changed correctly, and that the edited reports are displayed correctly in the profiles of the teachers.
+## 2.9 Data Transfer 
+The application's data transfer processes will be tested. It will be checked that the data is transferred correctly, that there is no data loss and that the data transfer processes are carried out in a stable manner.
+## 2.10 Course Rewiev 
+A review system will be tested where teachers can share their feedback on courses. Correct recording of feedback, correct display of teachers' reviews, and authorities' response to reviews will be checked.
+## 2.11 Downloading Excel Document
+It will be tested that teachers can download Excel documents about student grades and performance. It will be checked that the documents are downloaded correctly, that the content of the documents is created correctly and that the documents are downloaded correctly to the teachers' computers.
+## 2.12 Creating a Lesson and Exporting to Excel 
+It will be tested that teachers can create new lessons and transfer the data of these lessons to Excel documents. The correct creation of the lessons, the correct recording of the data, the correct creation of the Excel document and the correct transfer of the data to the content of the document will be checked.
