@@ -52,7 +52,7 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 
 ## 5.2 Course Creation
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/3938e752-3b95-4b09-a9b3-7c6d7b0a39d6)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/aa67f2df-c060-4fbb-9fca-97959e12f33c)
 
 ## 5.3 Exam Creation
 ## 5.4 Assignment Creation
