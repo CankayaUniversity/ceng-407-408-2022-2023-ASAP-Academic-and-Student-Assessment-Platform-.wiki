@@ -47,21 +47,13 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 * All High and Medium Priority test cases passed.
 # 5.Test Design Specifications
 ## 5.1 User Login
-| Version Number | Description of Changes |
-| --- | --- |
-| 1.0 | First Version |
-| Version Number | Description of Changes |
-| --- | --- | 
-| 1.0 | First Version |
-| 1.0 | First Version |
-
-| ID | 5.1 |
-| Purpose | Login to the system. |
+| ID  | 5.1  |
+| Purpose| Login to the system. |
 | Requirements | - |
-| Priority | H |
-| Dependency | |
-| Procedure | * Login with the information you registered
+| Priority  | H |
+| Dependency  |  | 
+| Procedure  | * Login with the information you registered
               * Redirect to home page upon successful login
               * Try to login with wrong username or password
               * Get a correct error message when logging in with invalid login information |
-| Cleanup | Exit |
+| Cleanup  | Exit  |
