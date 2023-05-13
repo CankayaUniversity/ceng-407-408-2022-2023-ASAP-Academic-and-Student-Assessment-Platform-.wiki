@@ -13,9 +13,9 @@ The use case test plans, test design guidelines, and test cases that match to th
 The login process of registered users will be tested. It will be tested that users log in with the correct username and password, and receive a correct error message when they try to log in with incorrect information.
 ## 2.2  Course Creation
 Teachers' process of creating new courses will be tested. Filling in the required fields such as course name, description and course content correctly and saving the course and creating successfully will be checked.
-## 2.3 Exam Creation: 
+## 2.3 Exam Creation
 Teachers' process of creating new exams will be tested. Correctly filling in required fields such as quiz name, description, questions and answers and saving the quiz will be checked for successful creation.
-## 2.4  Assignment Creation: 
+## 2.4  Assignment Creation
 Teachers' process of creating new assignments will be tested. Successful creation will be checked by correctly filling in the assignment name, description, deadline, and other required fields and saving the assignment.
 ## 2.5 Results and Grading 
 Correct calculation and grading of exam and homework results will be tested. Calculation of correct answers and answers, correct application of scoring methods will be checked.
@@ -49,3 +49,18 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ## 5.1 User Login
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/843253c8-dc09-42cd-82da-a746ce2ed106)
+
+## 5.2 Course Creation
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/3938e752-3b95-4b09-a9b3-7c6d7b0a39d6)
+
+## 5.3 Exam Creation
+## 5.4 Assignment Creation
+## 5.5 Results and Grading 
+## 5.6 Teacher Control Panel
+## 5.7 Report Generation
+## 5.8 Report Editing 
+## 5.9 Data Transfer 
+## 5.10 Course Rewiev
+## 5.11 Downloading Excel Document
+## 5.12 Creating a Lesson and Exporting to Excel 
