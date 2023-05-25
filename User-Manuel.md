@@ -28,7 +28,11 @@ Bu bilgilerden olan “Select a Course” içerisindeki derslerin Admin tarafın
 
 Generate excel üzerinden oluşturulmuş bir raporu bu sayfa aracılığı ile bilgisayarınızdan alabilir ve rapor oluşturmaya başlayabilirsiniz. Unutmayın ki istenen bilgilerin eksiksiz doldurulması lazım. Bu sayfada bulunan “Select Excel File” seçeneği üzerinden dersin excel dosyasını seçin. Bu excel dosyasının raporunu oluşturmak için de “OK” tuşuna basın. 
  
+## A3)Edit Report
 
+Eğer generate excel dosyasında bir hata yaptıysanız veya raporu oluşturmadan önce bazı verileri yanlış girdiyseniz buradan bu hatayı düzeltebilirsiniz. Bunun için bilgisayardan yapmış olduğunuz "düzeltilmiş excel dosyası"'nı sisteme yeniden yükleyin. Bu sayede sistemde kayıtlı olan excel dosyası yerine yeni bir excel dosyası eklenecektir.
+
+ 
  
 
  
