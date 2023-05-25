@@ -1,4 +1,4 @@
-> ### Introuction
+> ### Introduction
 > Academicians should collect the data of the courses they teach at the end of each year and report them to MÜDEK. But in the academic field, collecting the data of students and courses and putting them in the desired format is a laborious and time-consuming task. It takes time for someone to do this and it is very difficult to verify the accuracy of the work done. Teaching it to a computer takes time and patience. In today's assessment exams, the data shows all the questions that students answered incorrectly or correctly, the achievements of these questions and the net score of the student. Accordingly, the report cards of the students appear. By looking at these report cards, the student knows where to study and the teacher knows which subject to retell. The purpose of this research is to collect student and course data accurately, effectively and quickly, process them and make them available to MÜDEK.
 ***
 > ### Abstract
