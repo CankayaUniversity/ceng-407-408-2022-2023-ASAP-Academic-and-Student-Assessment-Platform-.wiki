@@ -77,6 +77,9 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/b6bd90f0-d13c-49d4-9816-d943b64c9b08)
 
 ## 5.9. Course Rewiev
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/b6a82fe8-dc22-49a4-b294-d3de5adb5031)
+
 ## 5.10. Downloading Excel Document
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/cb6bcd7d-9289-4f3a-b894-1f6daac2241a)
