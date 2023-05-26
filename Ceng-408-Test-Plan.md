@@ -67,7 +67,7 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 
 ## 5.7. Report Editing 
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/44e22fd5-6b21-4c0a-8e30-3e18d4d2151c)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/61216c61-c043-47f3-bd99-d03505c027d7)
 
 ## 5.8. Data Transfer 
 
