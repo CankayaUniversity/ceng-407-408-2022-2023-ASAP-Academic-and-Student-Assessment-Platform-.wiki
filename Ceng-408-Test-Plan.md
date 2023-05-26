@@ -80,4 +80,4 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 
 ## 5.11. Creating a Lesson and Exporting to Excel 
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/0c911633-1017-4798-bb39-4265a2dc31c7)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/d3a843d0-9202-48fd-9722-06a8b0dfabb4)
