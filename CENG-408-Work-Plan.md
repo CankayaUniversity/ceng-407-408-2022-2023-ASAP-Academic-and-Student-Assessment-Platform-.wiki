@@ -1,1 +1,2 @@
-https://docs.google.com/spreadsheets/d/13HJFpno3fhRhcdBteCSuUZ2mUBOg2J_a4wY4F0X8D3g/edit#gid=0 >CENG 408 Work Plan<
+https://docs.google.com/spreadsheets/d/13HJFpno3fhRhcdBteCSuUZ2mUBOg2J_a4wY4F0X8D3g/edit#gid=0 
+<a href="https://docs.google.com/spreadsheets/d/19pevA6xjY2fEecfJ0andgAh6paQsH3S-8YpkaSyI33A/edit#gid=0" rel="nofollow">CENG 408 Work Plan</a>
