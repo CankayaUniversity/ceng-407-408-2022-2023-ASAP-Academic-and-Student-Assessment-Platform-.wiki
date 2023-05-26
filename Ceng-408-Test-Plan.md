@@ -61,6 +61,9 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/237bdb83-5a3f-4385-bd7b-2f9509de8ee2)
 
 ## 5.5. Teacher Control Panel
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/617ef2e0-d2bb-4808-ab36-26b40ecc267b)
+
 ## 5.6. Report Generation
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/0d5bcbed-4a5a-48cf-993e-b5deb1a969a3)
