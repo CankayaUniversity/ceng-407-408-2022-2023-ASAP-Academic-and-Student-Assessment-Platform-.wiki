@@ -15,23 +15,21 @@ The login process of registered users will be tested. It will be tested that use
 Teachers' process of creating new courses will be tested. Filling in the required fields such as course name, description and course content correctly and saving the course and creating successfully will be checked.
 ## 2.3 Exam Creation
 Teachers' process of creating new exams will be tested. Correctly filling in required fields such as quiz name, description, questions and answers and saving the quiz will be checked for successful creation.
-## 2.4  Assignment Creation
-Teachers' process of creating new assignments will be tested. Successful creation will be checked by correctly filling in the assignment name, description, deadline, and other required fields and saving the assignment.
-## 2.5 Results and Grading 
+## 2.4 Results and Grading 
 Accurate calculation and grading of exam and homework results and calculation of their effects on the differential Course output and Progam output will be tested. The calculation of correct answers and responses, the correct application of scoring methods, and the correct display of results will be checked.
-## 2.6 Teacher Control Panel
+## 2.5 Teacher Control Panel
 The correct operation of the control panel, where teachers can perform administrator operations on the application, will be tested. Processes such as teachers managing their classes, creating lessons, quizzes and assignments, and viewing results will be controlled.
-## 2.7  Report Generation
+## 2.6  Report Generation
 The ability of teachers to generate reports on class and student performance will be tested. Correct generation of reports, correct implementation of report options, and display of reports in teachers' profiles will be checked.
-## 2.8 Report Editing 
+## 2.7 Report Editing 
 Teachers' ability to edit the reports they create and customize the report content will be tested. It will be checked that the editing process is done correctly, that the content of the report is changed correctly, and that the edited reports are displayed correctly in the profiles of the teachers.
-## 2.9 Data Transfer 
+## 2.8 Data Transfer 
 The application's data transfer processes will be tested. It will be checked that the data is transferred correctly, that there is no data loss and that the data transfer processes are carried out in a stable manner.
-## 2.10 Course Rewiev 
+## 2.9 Course Rewiev 
 A review system will be tested where teachers can share their feedback on courses. Correct recording of feedback, correct display of teachers' reviews, and authorities' response to reviews will be checked.
-## 2.11 Downloading Excel Document
+## 2.10 Downloading Excel Document
 It will be tested that teachers can download Excel documents about student grades and performance. It will be checked that the documents are downloaded correctly, that the content of the documents is created correctly and that the documents are downloaded correctly to the teachers' computers.
-## 2.12 Creating a Lesson and Exporting to Excel 
+## 2.11 Creating a Lesson and Exporting to Excel 
 It will be tested that teachers can create new lessons and transfer the data of these lessons to Excel documents. The correct creation of the lessons, the correct recording of the data, the correct creation of the Excel document and the correct transfer of the data to the content of the document will be checked.
 # 3. Features not to be tested
 ## 3.1 Compatibility of the Application on Different Devices 
@@ -58,26 +56,25 @@ In this document, “H” refers to the Highest priority, and “M” refers to 
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/0d8d9ed0-78c7-43c8-8b50-eebbdaaa410b)
 
-## 5.4 Assignment Creation
-## 5.5 Results and Grading 
-## 5.6 Teacher Control Panel
-## 5.7 Report Generation
+## 5.4 Results and Grading 
+## 5.5 Teacher Control Panel
+## 5.6 Report Generation
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/39574fc3-72e9-4dc2-88f7-c43adf3d9b14)
 
-## 5.8 Report Editing 
+## 5.7 Report Editing 
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/44e22fd5-6b21-4c0a-8e30-3e18d4d2151c)
 
-## 5.9 Data Transfer 
+## 5.8 Data Transfer 
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/b6bd90f0-d13c-49d4-9816-d943b64c9b08)
 
-## 5.10 Course Rewiev
-## 5.11 Downloading Excel Document
+## 5.9 Course Rewiev
+## 5.10 Downloading Excel Document
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/11ab6558-b599-41c3-9ee9-e4a76eed32a0)
 
-## 5.12 Creating a Lesson and Exporting to Excel 
+## 5.11 Creating a Lesson and Exporting to Excel 
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/92437764/0c911633-1017-4798-bb39-4265a2dc31c7)
