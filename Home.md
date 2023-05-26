@@ -22,7 +22,8 @@
 
 > *    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Excel-Templates">Excel Templates</a> <br>
 > *    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Literature-Review">​Literature Review </a> <br>
-> *   <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Work-Plan">​Work Plan</a><br>
+> *   <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Work-Plan">CENG 407 ​Work Plan</a><br>
+> *   <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/CENG-408-Work-Plan">CENG 408 ​Work Plan</a><br>
 > *    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Software-Requirement-Specification-(SRS)">SRS</a> <br>
 > *    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Software-Design-Document-(SDD)">SDD</a> <br>
 > *    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/CENG-407-Project-Report">CENG 407 Project Report</a> <br>
