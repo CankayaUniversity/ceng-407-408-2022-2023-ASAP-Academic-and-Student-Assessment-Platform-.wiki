@@ -2,82 +2,84 @@
 # 1) System Requirements
 User must use windows.
 # 2) Sign Up & Login Page
-İki tür kullanıcı hesabımız var. Birincisi adminler için olan hesaplar, diğeri de öğretmenler. Kullanıcı bilgileri daha önceden sisteme işlenmiş olacak ve admin tarafından öğretmenlere giriş yapabilmeleri için hesap bilgileri verilecektir.
+We have two types of user accounts. The first is accounts for admins, and the other is for teachers. User information will be previously processed into the system and account information will be given to teachers by the admin so that they can log in.
 
 # 3) Main Page
-Kullanıcı başarılı bir şekilde giriş yaptıktan sonra böyle bir pencere görecektir. Buradan giriliş yapılmış hesap türüne göre kullanıcı farklı seçenekler görecektir.
+After the user has successfully logged in, they will see such a window. From here, the user will see different options depending on the type of account logged in.
  
 ![Main Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/e9e75cf4-480a-436a-a3d0-d50c6abbd0a3)
 
 ## A)	User Panel (Teacher Panel)
-Kullanıcı user panel sayfasını açtığında aşağıdaki sayfayı görecektir. Başarılı bir giriş yapmış tüm öğretmenler bu sayfayı görebilir.  Bu panel 6 başlık altında incelenebilir. Bunlar aşağıdaki görselde gösterilmiştir.
+When the user opens the user panel page, they will see the following page. Teachers who have successfully logged in can see this page. This panel can be examined under 6 headings. These are shown in the image below.
  
 ![User Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/f6e82438-733d-4b98-83f5-da1ec5471d4c)
 
 
 ###  A1) Generate Excel
-Bu bölmeye tıkladığınız zaman size belli bir ders kaydını çıkarabilmek için gerekli bilgiler sorulacaktır. Bunlar “Select a Course”,”Midterm Count”,”Homework Count”,”Lab Count”,”Quiz Count”,”Project Count”, “DÇ Count”. 
+When you click on this pane, you will be asked for the necessary information to extract a particular course record. These are "Select a Course", "Midterm Count", "Homework Count", "Lab Count", "Quiz Count", "Project Count", "DÇ Count".
  
 ![Generate Excel](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/571db8aa-136f-46fe-972f-b26cfc97dae1)
 
-Bu bilgilerden olan “Select a Course” içerisindeki derslerin Admin tarafından sistemde belirtmiş olması lazım. Eğer ilgili ders sistemde yoksa Admin’den bu dersi açmasını isteyin. Geri kalan bilgiler öğretmenler tarafından girilmesi gereken bilgilerdir. Midterm, Final, Homework gibi olan birçok değer içlerinde soru sayısı bulundurur. Bu nedenle excel dosyası oluşturmadan önce ilgili başlığın soru sayısının sisteme girilmesi gereklidir. Gerekli bilgiler sisteme girildikten sonra sağ altta bulunan “Generate” tuşuna basarak bir excel dosyası oluşturabilirsiniz. Excel dosyası içerisinde bilgilerin nasıl doldurulması gerektiği ileriki başlıklarda anlatılmıştır.
+The courses in "Select a Course", which is one of this information, must be specified in the system by the Admin. If the relevant course is not in the system, ask the Admin to open this course. The rest of the information is the information that should be entered by the teachers. Many values ​​such as Midterm, Final, Homework contain the number of questions. For this reason, it is necessary to enter the number of questions of the relevant title into the system before creating an excel file. After the necessary information is entered into the system, you can create an excel file by pressing the "Generate" button at the bottom right.
 
 ###  A2) Create Report
 
 ![Create Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/104f28ab-3d00-4249-b9b1-780c4663eb76)
 
-Generate excel üzerinden oluşturulmuş bir raporu bu sayfa aracılığı ile bilgisayarınızdan alabilir ve rapor oluşturmaya başlayabilirsiniz. Unutmayın ki istenen bilgilerin eksiksiz doldurulması lazım. Bu sayfada bulunan “Select Excel File” seçeneği üzerinden dersin excel dosyasını seçin. Bu excel dosyasının raporunu oluşturmak için de “OK” tuşuna basın. 
+You can get a report created via "Generate excel" from your computer via this page and start generating the report. Please note that the requested information must be filled in completely. Select the excel file of the course via the "Select Excel File" option on this page. Press the “OK” button to generate the report of this excel file.
  
 ###  A3) Edit Report
 
-Eğer generate excel dosyasında bir hata yaptıysanız veya raporu oluşturmadan önce bazı verileri yanlış girdiyseniz buradan bu hatayı düzeltebilirsiniz. Bunun için bilgisayardan yapmış olduğunuz "düzeltilmiş excel dosyası"'nı sisteme yeniden yükleyin. Bu sayede sistemde kayıtlı olan excel dosyası yerine yeni bir excel dosyası eklenecektir.
+If you made an error in the generate excel file or entered some data incorrectly before generating the report, you can correct this error here. For this, reload the "corrected excel file" you made from the computer to the system. In this way, a new excel file will be added instead of the excel file registered in the system.
 
 ###  A4) Transfer Data
 
 <PLACEHOLDER TEXT>
  
 ### A5) Review Course
-Bu sayfadan sisteme yüklediğiniz excel dosyalarını görüntüleyebilirsiniz.
+From this page, you can view the excel files you have uploaded to the system.
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/4467aedc-de92-4ac2-8a2f-6a9a76d3e7e7)
 
-Bu dosyaları görebilmeniz için dosyaların aynı kullanıcı tarafından yapılmış ve sisteme yüklenmiş olması lazım. (Bu durum Admin için geçerli değildir.)
-Sistemi kullanabilmek ilk önce yıl seçilmelidir. Yıl seçildikten sonra ilgili dersin kodunu seçmeniz lazım. Bunları seçtikten sonra 
+In order for you to see these files, they must be made by the same user and uploaded to the system. (This does not apply to Admin.)
+To be able to use the system, the year must first be selected. After the year is selected, you need to select the code of the relevant course. After selecting them, you will be able to see the data written in excel in the table below.
 
 ###  A6) Download Excel
-Bu sayfadan seçtiğiniz dersin excel dosyasını indirebilirsiniz.
+
+You can download the excel file of the course you have chosen from this page.
 
 
 ## B) Admin Panel
-Bu panele erişebilmek için admin olarak giriş yapmış olmanız lazım. Bu panelde ders kayıtları oluşturma, güncelleme ve silme yapılabiliyor.
+You must be logged in as an admin to access this panel. In this panel, course registrations can be created, updated and deleted.
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/11789355-7bd5-463c-8344-3718821ef368)
 
 ### B1) Add Course
-Burada öğretmenlerin doldurabilmesi için ders açılır. Bu açılan ders için "Course Name", "Course Year", "Student Count", "DÇ Count" bilgileri girilir. 
+Here, the lesson opens for teachers to fill out. "Course Name", "Course Year", "Student Count", "DÇ Count" information is entered for this opened course.
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/58f812f0-afad-432b-8ee3-3a191948cb6a)
 
-Veriler doğru girildikten sonra bir tablo oluşturulur. Bu tabloda DÇ-PÇ ilişkisini yapabilirsiniz. Kutucuklarda işaretlenen her bir tik ilgili satır ve sütun'un ilişkili olduğunu gösterir. Bu değerler öğretmenler tarafından girilen verilerin hesaplanması için kullanılacaktır. Bu yüzden bu bölümün doğru doldurulduğuna emin olun. İlgili işlemi bitirdikten sonra "Ok" tuşuna basın.
+After the data is entered correctly, a table will be created. In this table, you can make the DÇ-PÇ relationship. Each tick in the boxes indicates that the relevant row and column are related. These values ​​will be used to calculate the data entered by the teachers. Therefore, make sure that this section is filled correctly. After completing the relevant process, press the "Ok" button.
 
 ### B2) Update Course
 
-Bu sekmeyi kullanıp bir dersin dç-pç tablosunu değiştirebilirsiniz.
+You can use this tab to change the dc-pc table of a course.
 
 ### B3) Delete Course
 
-Sistemde yazılmış yanlış, eksik veya istenmeyen dosyaları buradan silebilirsiniz.
+You can delete incorrect, missing or unwanted files written on the system here.
 
 # 4)Excel Files
 
-Bu bölme excel dosyalarının nasıl doldurulması gerektiği hakkında genel bilgi içerir.
+This pane contains general information about how to fill out excel files.
 
 ## a)Generate Excel Files
 
-Bu dosyalar öğretmenlerin Generate Excel bölümündeki işlemlerden sonra oluşur. Dosyalarda belirtilen yerlerin doldurulması gerekir. Eğer bu değerler çelişkili girilirse sistem rapor oluştururken doğru puanlama yapamaz. Bu nedenle şekilde gösterildiği gibi bilgilerin eksiksiz ve doğru girilmesi lazım.
+These files are created after the operations in the "Generate Excel". The specified fields in the files must be filled. If these values ​​are entered inconsistently, the system cannot score correctly while generating the report. For this reason, the information as shown in the figure must be entered completely and correctly.
 
-İlgili dosya doldurulduktan sonra rapor oluşturmak için sisteme yüklenebilir.
+After the relevant file is filled, it can be uploaded to the system to generate a report.
 
 ## b)Report Excel Files
 
-Bu dosyalar üzerinde değişim olmuştur. Girdiğiniz verilere ek olarak bazı hesaplamalar ve son değer tabloları excel dosyasına eklenmiştir. Bu veriler ilgili yerlerde kullanmak için hazırdır. Ancak daha önceden belirtilmiş hatalar yaptıysanız dosya hatalı çıkacaktır. Dosyadaki verileri kullanmadan önce doğruluğuna emin olunuz.
+There have been changes on these files. In addition to the data you entered, some calculations and final value tables have been added to the excel file. This data is ready for use where relevant. However, if you have made the previously mentioned errors, the file will not give the correct results. Before using the data in the file, make sure it is correct.
  
