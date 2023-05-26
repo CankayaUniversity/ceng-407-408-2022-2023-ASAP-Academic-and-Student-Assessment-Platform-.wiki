@@ -18,7 +18,7 @@ Teachers' process of creating new exams will be tested. Correctly filling in req
 ## 2.4  Assignment Creation
 Teachers' process of creating new assignments will be tested. Successful creation will be checked by correctly filling in the assignment name, description, deadline, and other required fields and saving the assignment.
 ## 2.5 Results and Grading 
-Correct calculation and grading of exam and homework results will be tested. Calculation of correct answers and answers, correct application of scoring methods will be checked.
+Accurate calculation and grading of exam and homework results and calculation of their effects on the differential Course output and Progam output will be tested. The calculation of correct answers and responses, the correct application of scoring methods, and the correct display of results will be checked.
 ## 2.6 Teacher Control Panel
 The correct operation of the control panel, where teachers can perform administrator operations on the application, will be tested. Processes such as teachers managing their classes, creating lessons, quizzes and assignments, and viewing results will be controlled.
 ## 2.7  Report Generation
