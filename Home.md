@@ -1,9 +1,9 @@
->  # Welcome to the ceng-407-408-2022-2023 ASAP(Academic-and-Student-Assessment-Platform) Wiki!
+  # Welcome to the ceng-407-408-2022-2023 ASAP(Academic-and-Student-Assessment-Platform) Wiki!
 
 
 ***
 
-> <h2>TEAM MEMBERS</h2>
+ <h2>TEAM MEMBERS</h2>
 
 >  *    <a href = "https://github.com/EsatYener">Esat Yener  </a> - 201811065 <br>
 >  *   Alperen SÜTÇÜ - 201911058<br>
@@ -12,13 +12,13 @@
 
 ***
 
-> <h2>ADVISOR</h2>
+ <h2>ADVISOR</h2>
 
 >  * Prof. Dr. Ahmet COŞAR
 
 ***
 
-> <h2>CONTENTS</h2>
+ <h2>CONTENTS</h2>
 
 > *    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Excel-Templates">Excel Templates</a> <br>
 > *    <a href = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/wiki/Literature-Review">​Literature Review </a> <br>
@@ -31,6 +31,6 @@
 
 
 ***
-> <h2>LINKS</h2>
+ <h2>LINKS</h2>
 
 >* [WebPage](https://esatyener.wixsite.com/asap)
