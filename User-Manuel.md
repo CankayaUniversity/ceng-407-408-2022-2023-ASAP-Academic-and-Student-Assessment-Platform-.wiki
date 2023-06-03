@@ -2,9 +2,9 @@
 # 1) System Requirements
 User must use windows.
 # 2) Sign Up & Login Page
-We have two types of user accounts. The first is accounts for admins, and the other is for teachers. User information will be previously processed into the system and account information will be given to teachers by the admin so that they can log in.
+We have two types of user accounts. The first is accounts for admins, and the other is for teachers.
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/4ad0cd7d-e66e-426c-8e2d-0150ee884379)
-
+ User information will be previously processed into the system and account information will be given to teachers by the admin so that they can log in.
 
 # 3) Main Page
 After the user has successfully logged in, they will see such a window. From here, the user will see different options depending on the type of account logged in.
