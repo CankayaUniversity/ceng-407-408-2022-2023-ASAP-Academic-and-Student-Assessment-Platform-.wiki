@@ -73,8 +73,6 @@ In our project,<br>
  System will have a database and it will communicate using phyton. 
 ## 3.2 Functional Requirements
 ### 3.2.1 Use Case Diagrams
-![image](https://user-images.githubusercontent.com/92437764/208301118-0e0d723d-d892-4027-ad10-4029ff81b585.png)
-![image](https://user-images.githubusercontent.com/92437764/210132747-0e31e285-af12-4284-a528-932e5e4ca257.png)
 ![image](https://user-images.githubusercontent.com/92437764/210132755-846678b4-3691-4ac8-a95f-6787d6123674.png)
 ![image](https://user-images.githubusercontent.com/92437764/210132758-2348a2aa-77b6-4fc5-a1e5-9514b20c7512.png)
 
