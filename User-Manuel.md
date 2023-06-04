@@ -1,6 +1,21 @@
 
 # 1) System Requirements
-User must use windows.
+Listed below are the system requirements required for this desktop application to work:
+
+## Minimum Requirements
+Operating System: Windows 10, macOS 10.14 or newer, Ubuntu 18.04 or newer
+Processor: Intel Core i5 or equivalent
+Memory: 8GB RAM
+Storage: At least 20 GB of free disk space
+## Recommended Requirements
+Operating System: Windows 10, macOS 11.0 or newer, Ubuntu 20.04 or newer
+Processor: Intel Core i7 or equivalent
+Memory: 16 GB RAM or more
+Storage: At least 50 GB of free disk space
+## Additional Requirements
+Internet Connection: Internet connection is required to enjoy the full functionality of the application.
+Screen Resolution: A minimum resolution of 1280x768 is recommended.
+
 # 2) Sign Up & Login Page
 We have two types of user accounts. The first is accounts for admins, and the other is for teachers.
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/assets/66706410/4ad0cd7d-e66e-426c-8e2d-0150ee884379)
