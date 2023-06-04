@@ -25,7 +25,7 @@
 ***
 
 > ### Conclusion
->   The Academic and Student Assessment Platform (ASAP) is designed to provide easier and more regular outputs of the data requested by the MUDEK. First of all, after the teachers enter the data from exams, assignments, quizzes and finals into the designed excel, these excel files are loaded into the program and the program saves the data to the database. After the program has successfully saved the data to the database, the processed version of this data is given as excel  documentation if desired. In this way, schools will be able to prepare the data requested by the MUDEK institution from the schools more easily and quickly. 
+>   The Academic and Student Assessment Platform (ASAP) is designed to provide easier and more regular outputs of the data requested by the MUDEK. First of all, after the admins enter the lesson into the system, teachers can generate Excel templates from these lesson files to input their lesson information in these Excel files without changing anything else. After loading the now-filled, Excel file to the system, teachers can reuse the Excel file to generate a new version of this Excel file which now includes the new DC tables within.
 
 
 
