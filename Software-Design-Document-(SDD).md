@@ -17,7 +17,7 @@ With this project we aim to reduce time and effort needed to collect course data
 | Google Drive | Google Drive is a file storage and synchronization service developed by Google. |
 
 # 2. System Overview
-While designing our interfaces, we aimed to be generally understandable and user-friendly. When we try to access our desktop application, the application's login page is displayed first. On this login page, there are 2 different login options for users: admin, teacher. A teacher who does not have authorization can add a user account by talking to the admin. After logging in to the application, the panel page opens according to the user's competence. There is an admin and teacher panel. They can provide access to screens such as reports to be created, course contents, acquisition information entries, student information. <br> <br>
+While designing our interfaces, we aimed to be generally understandable and user-friendly. When we try to access our desktop application, the application's login page is displayed first. After logging in to the application, the panel page opens according to the user's competence. There is an admin and teacher panel. They can provide access to screens such as reports to be created, course contents, acquisition information entries, and student information. <br> <br>
 The required gain results can be obtained by entering the required inputs from the Excel application, and then the data can be transferred to the application and reports can be created. The database is used in the transfer and storage of this data.
 
 # 3. Design Approach
@@ -27,32 +27,14 @@ The required gain results can be obtained by entering the required inputs from t
 ## 3.2 Activity Diagram
 ### 3.2.1 Login
 ![login activity diagram](https://user-images.githubusercontent.com/116161506/210836439-3e38c57c-1204-41a9-976d-cd961dc84b41.png)
-### 3.2.2 ForgotPassword
-![forgot password activity diagram](https://user-images.githubusercontent.com/116161506/210836454-2c2e3191-5e0e-409d-849d-c234a6ea69f8.png)
-### 3.2.3 ViewUserPanel
-![view user panel activity diagram](https://user-images.githubusercontent.com/116161506/210836488-b7ab3617-297e-458a-8532-4c9b6c432850.png)
-### 3.2.4 ViewAdminPanel
-![view admin panel activity diagram](https://user-images.githubusercontent.com/116161506/210836498-5b1e4c00-12ad-4ce0-a0a1-03f394cee19b.png)
-### 3.2.5 Auhentication 
-![auhentication activity diagram](https://user-images.githubusercontent.com/116161506/210836516-4a4ee58a-b841-4e83-8884-a4c0fcbe4e62.png)
-### 3.2.6 InputData 
-![image (2)](https://user-images.githubusercontent.com/116161506/210836939-89ea11e4-a9e5-44d5-9fb8-fd0a98c889fb.png)
-### 3.2.7 CalculateData
-![image (1)](https://user-images.githubusercontent.com/116161506/210836922-96d406a8-a491-414b-8e71-1723a24460a7.png)
-### 3.2.8 GenerateRule
-![image (3)](https://user-images.githubusercontent.com/116161506/210836945-495c93cd-2028-4ce4-9188-c1b028a38c78.png)
-### 3.2.9 CompileData 
-![image (4)](https://user-images.githubusercontent.com/116161506/210836959-c787ed96-ba6a-414b-8c5d-f4de683fda7c.png)
-### 3.2.10 MakeGraph 
-![image](https://user-images.githubusercontent.com/116161506/210836979-28f33038-ecf8-402a-b0a5-d7f24db90019.png)
-###  3.2.11 AddCourse
-![add course ac](https://user-images.githubusercontent.com/66706410/210850174-f729508f-1dd5-4e1c-8615-5599676ba9c7.PNG)
-###  3.2.12 ReviewCourse
-![Review Course ac](https://user-images.githubusercontent.com/66706410/210850289-12aef484-ec06-4403-986b-192fb50eebf0.PNG)
-###  3.2.13 UpdateCourse
-![update course ac](https://user-images.githubusercontent.com/66706410/210850390-59e214ae-e180-4e95-9212-31f7568d4cb3.PNG)
-### 3.2.14 DeleteCourse
-![Delete Course ac](https://user-images.githubusercontent.com/66706410/210850529-091910d4-f1e4-442d-8bcc-77a82667d697.PNG)
+### 3.2.2 CreateReport
+![Create Report](https://github.com/R3TR05PH3R3/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/main/CreateReport.png)
+### 3.2.3 GenerateExcel 
+![Generate Excel](https://github.com/R3TR05PH3R3/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/main/GenerateExcel.png)
+### UploadCourse/UploadFile
+![Upload diagrams activity ](https://github.com/R3TR05PH3R3/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/main/UploadCourse%20and%20UploadFile.png)
+### getCourse/ getFile/ getCourseList
+![get file functions activity](https://github.com/R3TR05PH3R3/ceng-407-408-2022-2023-ASAP-Academic-and-Student-Assessment-Platform-/blob/main/getCourse%20getFile%20getCourseList.png)
 ## 3.3 Sequence Diagram
 ### 3.3.1 Login
 ![login sequance](https://user-images.githubusercontent.com/116161506/210837383-9cfcdb01-15f9-475d-890e-6e256f6e0fe5.png)
