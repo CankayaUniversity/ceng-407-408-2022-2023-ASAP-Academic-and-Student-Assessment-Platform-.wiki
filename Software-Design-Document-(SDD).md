@@ -9,9 +9,9 @@ The scope of this project is to implement a flexible platform that collects and 
 | Desktop Application | A software application developed particularly to run on desktop devices rather than smartphones or tablets , such as computers. |
 | Microsoft-Excel | Spreadsheet program available for both Windows and Mac OS X platforms. |
 | C# | General-purpose high-level programming language supporting multiple paradigms. |
-| Database | Environment where data is stored on a local computer or server. |
+| Database | environment where data is stored on a local computer or server. |
 | Microsoft-Word | Word processing program+ |
-| Software Requirement Specification (SRS) | A document describing what the software will do and how it can be anticipated to perform. |
+| Software Design Document (SDD) | Software Design Document,is a written outline of the development of a course or a description of a software product. |
 | User interface | Users interact with a computer program or system. |
 | Google Drive | Google Drive is a file storage and synchronization service developed by Google. |
 
